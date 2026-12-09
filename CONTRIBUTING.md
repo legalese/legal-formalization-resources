@@ -13,6 +13,9 @@ If you are not sure where something fits, open an issue and describe it.
 
 ## What a row needs
 
+The tables differ, so fill the columns of the table you are adding to.
+Where a column below is missing from that table, you need not add it.
+
 | Column | What to write |
 |---|---|
 | Name and link | A public page that anyone can open |

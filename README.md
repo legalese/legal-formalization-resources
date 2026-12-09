@@ -5,7 +5,9 @@ Who is putting law into formal form, what they use, and where to get the text.
 **Adding your own work:** see [CONTRIBUTING.md](CONTRIBUTING.md) and send a pull request.
 
 Checked on 9 December 2026.
-Descriptions come from each project's own pages; except in the first section, we have not examined the work and have built or tested none of it.
+Descriptions come from each project's own pages.
+The **Level** column in the first section is our own reading of the files, at: lean-us-law `715f0c4dc`, lean-tax-models `29d07f17`, global-law `f2c98dd20ed`, lean-canadian-law `001a342`, lean-qc-law `5ae47a69`, commons `c70407275`.
+We have built or tested none of the work listed under other people's names.
 Many of the Lean repositories are only days old, so expect change.
 A listing is not an endorsement.
 Legalese maintains this list and appears in it.
@@ -59,7 +61,7 @@ Found by search; not examined.
 
 | Project | What it covers | Terms |
 |---|---|---|
-| [us-tax-lean](https://github.com/nlaanait/us-tax-lean) | Internal Revenue Code §351 | Custom |
+| [us-tax-lean](https://github.com/nlaanait/us-tax-lean) | Internal Revenue Code §351 | CC0 |
 | [CraneQ engine](https://github.com/craneq-io/engine) | 26 USC §7703(a) | None stated |
 | [retirement-tax-proofs](https://github.com/peyton-thalman/retirement-tax-proofs) | Federal tax 2026, marginal rates for retirees | Apache-2.0 |
 | [lean-us-ca-tax](https://github.com/Trinkle23897/lean-us-ca-tax) | Federal and California tax, 2025 | CC0 |
@@ -75,8 +77,8 @@ Found by search; not examined.
 | [lean-halifax-law](https://github.com/meetr1912/lean-halifax-law) | Halifax by-laws and Charter | MIT |
 | [ar-law-proofs](https://github.com/augusto-rehfeldt/ar-law-proofs) | Argentine national tax law | None stated |
 | [ley-chilena-lean](https://github.com/elcomparemaquito/ley-chilena-lean) | Chilean legislation (also Catala) | MIT |
-| [lean-br-law](https://github.com/bruno-lambreht/lean-br-law) | Brazilian federal, state and municipal law | Custom |
-| [leis-formais](https://github.com/brenorb/leis-formais) | Brazilian Constitution and federal law | Custom |
+| [lean-br-law](https://github.com/bruno-lambreht/lean-br-law) | Brazilian federal, state and municipal law | CC0 |
+| [leis-formais](https://github.com/brenorb/leis-formais) | Brazilian Constitution and federal law | MIT |
 | [LeanDRO](https://github.com/franklinbaldo/leandro) | Brazilian law | MIT |
 
 ### Lean: Europe
@@ -104,17 +106,17 @@ Found by search; not examined.
 
 | Project | What it covers | Terms |
 |---|---|---|
-| [lean-indian-law](https://github.com/saientropy/lean-indian-law) | Indian Constitution, central and state law | Custom |
+| [lean-indian-law](https://github.com/saientropy/lean-indian-law) | Indian Constitution, central and state law | Apache-2.0 |
 | [BNS-Lean-Check](https://github.com/pragyaangaur/BNS-Lean-Check) | India, Bharatiya Nyaya Sanhita 2023 | MIT |
 | [Dhaal](https://github.com/sayyadirfanali/dhaal) | India, Income Tax Act 2025 rebate and cess | MIT |
 | [jp-law-lean](https://github.com/eightman999/jp-law-lean) | Japanese statutes, citations | Apache-2.0 |
 | [jp-law-verification](https://github.com/takanotaiga/jp-law-verification-) | Japanese law, structure and citations | None stated |
 | [japan-tax-law-lean](https://github.com/Unjuno/japan-tax-law-lean) | Japanese tax law | MIT |
-| [lawean](https://github.com/bokuweb/lawean) | Japanese amending laws | Custom |
-| [FormalizeLaw-KR](https://github.com/hermesheekon-ctrl/FormalizeLaw-KR) | Korean tax statutes | Custom |
+| [lawean](https://github.com/bokuweb/lawean) | Japanese amending laws | PolyForm Noncommercial 1.0.0 |
+| [FormalizeLaw-KR](https://github.com/hermesheekon-ctrl/FormalizeLaw-KR) | Korean tax statutes | MIT |
 | [korea-constitution-lean](https://github.com/kuil09/korea-constitution-lean) | Constitution of the Republic of Korea | None stated |
 | [lean-law-ext](https://github.com/seungmiyoon/lean-law-ext) | Korean regulations | None stated |
-| [lean-cn-law](https://github.com/YinkaiYu/lean-cn-law) | PRC statutes | Custom |
+| [lean-cn-law](https://github.com/YinkaiYu/lean-cn-law) | PRC statutes | Apache-2.0 |
 | [china-law-lean-atlas](https://github.com/ai-yang/china-law-lean-atlas) | PRC Civil Code and three tax laws | None stated |
 | [china-tax-lean](https://github.com/hrf666666/china-tax-lean) | Mainland China tax | MIT |
 | [china-criminal-law-formalization](https://github.com/liyiliuxingyu/china-criminal-law-formalization) | PRC Criminal Law | None stated |
@@ -127,7 +129,7 @@ Found by search; not examined.
 | [catala-examples](https://github.com/CatalaLang/catala-examples) | French benefits, income tax and succession, and others | Catala | Apache-2.0 |
 | [catala-tax](https://github.com/vvaldo1/catala-tax) | US federal income tax, 2025 | Catala | AGPL-3.0 |
 | [Mlang](https://github.com/MLanguage/mlang) | French income tax | M language | GPL-3.0 |
-| [OpenFisca-France](https://github.com/openfisca/openfisca-france) | French tax and benefits | OpenFisca | AGPL |
+| [OpenFisca-France](https://github.com/openfisca/openfisca-france) | French tax and benefits | OpenFisca | AGPL-3.0 |
 | [OpenFisca Aotearoa](https://github.com/BetterRules/openfisca-aotearoa) | New Zealand legislation | OpenFisca | AGPL-3.0 |
 | PolicyEngine [US](https://github.com/PolicyEngine/policyengine-us), [UK](https://github.com/PolicyEngine/policyengine-uk), [Canada](https://github.com/PolicyEngine/policyengine-canada) | Tax and benefit law | Python | AGPL-3.0 |
 | [GETTSIM](https://github.com/ttsim-dev/gettsim) | German taxes and transfers | Python | AGPL-3.0 |
@@ -169,7 +171,9 @@ Found by search; not examined.
 | [Logical English](https://github.com/LogicalContractsOrg/LogicalEnglish2) | Controlled English for executable rules, translated to Prolog |
 | [OpenFisca](https://openfisca.org/en/) | An engine for tax and benefit law as code |
 | [PolicyEngine](https://www.policyengine.org/us) | Tax and benefit rules and microsimulation |
+| [PROLEG](https://kaken.nii.ac.jp/en/report/KAKENHI-PROJECT-23300062/23300062seika)† | Logic programming for reasoning in Japanese civil litigation (Ken Satoh) |
 | [Publicodes](https://publi.codes/) | A rule language for public-interest calculations |
+| [RegelSpraak](https://publications.cohubicol.com/typology/regelspraak/) | Controlled natural language for executable tax rules (Dutch Tax Administration) |
 | [s(CASP)](https://github.com/SWI-Prolog/sCASP) | Goal-directed answer set programming, used for legal rules |
 | [Stipula](https://github.com/stipula-language/stipula) | A language for legal contracts |
 | [Symboleo](https://github.com/Smart-Contract-Modelling-uOttawa/Symboleo-IDE) | Contracts specified as obligations and powers, with a model checker |
@@ -200,7 +204,7 @@ Found by search; not examined.
 ## Corpora of legislation, regulation and other legal text
 
 Read each source's terms before using its text.
-† marks a link we could not open by script; it comes from a search result or another project's page.
+A † anywhere on this page marks a link we did not open by script; it comes from a search result or another project's page.
 
 ### Special mentions
 
@@ -236,8 +240,8 @@ Read each source's terms before using its text.
 | New Zealand | [Legislation API](https://api.legislation.govt.nz/docs/) | API key |
 | Norway | [Lovdata API](https://lovdata.no/info/api) | NLOD 2.0 |
 | Poland | [Sejm ELI API](https://api.sejm.gov.pl/eli.html) | Free |
-| Singapore | [eGazette](https://www.egazette.gov.sg/terms-of-use) | Reproduction permitted with a notice |
-| Singapore | [Singapore Statutes Online](https://sso.agc.gov.sg/)† | Terms restrict automated extraction |
+| Singapore | [eGazette](https://www.egazette.gov.sg/terms-of-use) | Reproduction permitted with a notice; the permission can be withdrawn |
+| Singapore | [Singapore Statutes Online](https://sso.agc.gov.sg/)† | See site |
 | Spain | [BOE open data](https://www.boe.es/datosabiertos/api/api.php) | Reuse conditions |
 | Sweden | [Riksdag open data](https://www.riksdagen.se/sv/dokument-och-lagar/riksdagens-oppna-data/) | See site |
 | Switzerland | [Fedlex](https://swiss.github.io/fedlex-jolux/introduction.html) | See site |
