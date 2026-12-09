@@ -6,7 +6,7 @@ Who is putting law into formal form, what they use, and where to get the text.
 
 Checked on 9 December 2026.
 Descriptions come from each project's own pages.
-The **Level** column in the first section is our own reading of the files, at: lean-us-law `715f0c4dc`, lean-tax-models `29d07f17`, global-law `f2c98dd20ed`, lean-canadian-law `001a342`, lean-qc-law `5ae47a69`, commons `c70407275`.
+The **Level** column in the first section is our own reading of the files, at: lean-us-law `715f0c4dc`, lean-tax-models `29d07f17`, global-law `f2c98dd20ed`, lean-canadian-law `001a342`, lean-qc-law `5ae47a69`, lean-montreal-law `299bf928`, commons `c70407275`.
 We have built or tested none of the work listed under other people's names.
 Many of the Lean repositories are only days old, so expect change.
 A listing is not an endorsement.
@@ -48,6 +48,12 @@ Levels: **structure** (sections, numbering, cross-references), **decisions** (ru
 |---|---|---|---|---|
 | [andrewkoumoudjian/lean-qc-law](https://github.com/andrewkoumoudjian/lean-qc-law) | Quebec statutes and regulations, French with the English compared | Lean, Catala | Structure; a small executable pilot and a Catala tax model | None stated |
 
+### Montreal
+
+| Repository | What it covers | Form | Level | Terms |
+|---|---|---|---|---|
+| [hristovassilev/lean-montreal-law](https://github.com/hristovassilev/lean-montreal-law) | Montreal's catalogue of 29,962 by-laws, orders and resolutions; its housing by-law, its traffic by-law and its Charter in both languages, article by article | Lean | Structure; small decision models with proofs for heating, water use, petitions and council votes | Code MIT; source texts under their publishers' terms |
+
 ### Singapore
 
 | Repository | What it covers | Form | Level | Terms |
@@ -75,7 +81,6 @@ Found by search; not examined.
 
 | Project | What it covers | Terms |
 |---|---|---|
-| [lean-montreal-law](https://github.com/hristovassilev/lean-montreal-law) | Montreal by-laws | MIT |
 | [lean-halifax-law](https://github.com/meetr1912/lean-halifax-law) | Halifax by-laws and Charter | MIT |
 | [ar-law-proofs](https://github.com/augusto-rehfeldt/ar-law-proofs) | Argentine national tax law | None stated |
 | [ley-chilena-lean](https://github.com/elcomparemaquito/ley-chilena-lean) | Chilean legislation (also Catala) | MIT |
