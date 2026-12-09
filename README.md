@@ -16,6 +16,8 @@ Legalese maintains this list and appears in it.
 - [Other formalizations](#other-formalizations)
 - [Formalizers](#formalizers)
 - [Corpora of legislation, regulation and other legal text](#corpora-of-legislation-regulation-and-other-legal-text)
+- [Responsible disclosure for legal bug hunts](#responsible-disclosure-for-legal-bug-hunts)
+- [Coming soon](#coming-soon)
 
 ## Formalizations we have looked through
 
@@ -259,3 +261,35 @@ A † anywhere on this page marks a link we did not open by script; it comes fro
 | [Open Australian Legal Corpus](https://huggingface.co/datasets/isaacus/open-australian-legal-corpus) | Australian legislation and decisions | CC BY 4.0, with per-document licences |
 | [C-DBR](https://zenodo.org/records/18136147) | Consolidated German federal law | CC0 |
 | [LexGLUE](https://huggingface.co/datasets/coastalcph/lex_glue) | English legal benchmark tasks | CC BY 4.0 |
+
+## Responsible disclosure for legal bug hunts
+
+Anyone hunting for bugs in law should consider adopting the responsible disclosure practices of software.
+A flaw in a statute can be used before it is repaired, and repair can take a legislature a long time.
+
+Practices worth borrowing:
+
+- **Check before you report.**
+  Automated checks produce many candidates that are not faults, so read each one against the official text.
+- **Ask whether it matters.**
+  Say who would be treated differently, and look for a reason the drafting may be deliberate.
+- **Tell those who can fix it first,** such as the drafting office, the responsible ministry or regulator, or a law reform body, and give them a reasonable time before you publish.
+- **Hold back what could be used to do harm** until it is fixed or the time you gave has passed.
+  A harmless drafting slip can be published more freely than a working loophole.
+
+Further reading:
+
+- Felix Ringe and Linus Folkerts, [Legal exploits may emerge at scale](https://felixringe.com/legal-exploits) (28 October 2026).
+  Its authors write that they share only vulnerabilities whose exploitation they believe would not cause serious harm.
+- Greg Sadler and Nathan Sherburn, [Legal Zero-Days: A Novel Risk Vector for Advanced AI Systems](https://arxiv.org/abs/2508.10050).
+- From software: the [CERT Guide to Coordinated Vulnerability Disclosure](https://certcc.github.io/CERT-Guide-to-CVD/).
+
+## Coming soon
+
+**Not yet written.**
+We will publish a skill, instructions that an AI agent can follow, for the pipeline that encodes law into Lean and into L4:
+
+1. **Get the text:** optionally scrape an official source, within its terms, or download one of Lexifina's per-country repositories.
+2. **Read it** into plain structured data that is tied to no particular tool.
+3. **Encode it at the level you choose** (structure, decisions, obligations), into Lean and into L4.
+4. **Check it,** and measure how often what it reports is right.
