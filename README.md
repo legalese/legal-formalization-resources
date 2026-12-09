@@ -16,6 +16,7 @@ Legalese maintains this list and appears in it.
 - [Other formalizations](#other-formalizations)
 - [Formalizers](#formalizers)
 - [Corpora of legislation, regulation and other legal text](#corpora-of-legislation-regulation-and-other-legal-text)
+- [Citation graphs](#citation-graphs)
 - [Responsible disclosure for legal bug hunts](#responsible-disclosure-for-legal-bug-hunts)
 - [Coming soon](#coming-soon)
 
@@ -267,6 +268,17 @@ A † anywhere on this page marks a link we did not open by script; it comes fro
 | [Open Australian Legal Corpus](https://huggingface.co/datasets/isaacus/open-australian-legal-corpus) | Australian legislation and decisions | CC BY 4.0, with per-document licences |
 | [C-DBR](https://zenodo.org/records/18136147) | Consolidated German federal law | CC0 |
 | [LexGLUE](https://huggingface.co/datasets/coastalcph/lex_glue) | English legal benchmark tasks | CC BY 4.0 |
+
+## Citation graphs
+
+Graphs of which legal text cites, amends or repeals which, for case law and legislation.
+The structural Lean encodings listed above are graphs of this kind too: they record which section cites which.
+
+| Name | What it holds | Kind | Terms |
+|---|---|---|---|
+| [nibzard/nn-ingest](https://github.com/nibzard/nn-ingest) | A crawler for Croatia's official gazette, *Narodne novine*, from 1990, that records which acts amend, change, repeal or are based on which | Legislation | Code: none stated |
+| [Narodne Novine Metadata Graph](https://huggingface.co/datasets/nibzard/narodne-novine-metadata-graph) | nn-ingest's published snapshot: 97,012 acts and 37,183 links, 1990 to 2026 | Legislation | "Other" on the dataset card |
+| [CourtListener Citations Map](https://wiki.free.law/c/courtlistener/help/api/bulk-data/bulk-legal-data) | A table of which US court opinion cites which, and how deeply, in the bulk data | Case law | No known copyright restrictions |
 
 ## Responsible disclosure for legal bug hunts
 
