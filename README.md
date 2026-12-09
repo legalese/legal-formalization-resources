@@ -219,6 +219,7 @@ A † anywhere on this page marks a link we did not open by script; it comes fro
 | [Zeeker](https://data.zeeker.sg/) | Singapore judgments, data protection material, newsrooms, commentary | CC BY 4.0 unless noted |
 | [Pile of Law](https://huggingface.co/datasets/pile-of-law/pile-of-law) | English legal and administrative text, including US regulations and state codes | CC BY-NC-SA 4.0 |
 | [MultiLegalPile](https://huggingface.co/datasets/joelniklaus/Multi_Legal_Pile) | Legislation, case law and contracts in 24 languages | CC BY-NC-SA 4.0, with per-source licences |
+| [LOCUS v1](https://huggingface.co/datasets/LocalLaws/LOCUS-v1) ([paper](https://arxiv.org/abs/2606.19334), [code](https://github.com/transpAIrency/LOCUS)) | US municipal and county ordinances: about 2.7 million sections, covering 2,410 of 3,144 counties, with labels assigned by models | CC BY-NC 4.0 |
 | [SEC EDGAR](https://www.sec.gov/developer)† | US securities filings | Free, with fair-access limits |
 | [lexifina/global-law](https://github.com/lexifina/global-law) | Git histories of law, one repository per jurisdiction or court, for example [singapore-law](https://github.com/lexifina/singapore-law), [singapore-caselaw](https://github.com/lexifina/singapore-caselaw), [israel-law](https://github.com/lexifina/israel-law) | Each repository states its own terms |
 | [Legalize](https://github.com/legalize-dev/legalize) | National laws as Markdown with git history | Code MIT; text terms vary |
