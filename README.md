@@ -134,6 +134,7 @@ Found by search; not examined.
 | [china-tax-lean](https://github.com/hrf666666/china-tax-lean) | Mainland China tax | MIT |
 | [china-criminal-law-formalization](https://github.com/liyiliuxingyu/china-criminal-law-formalization) | PRC Criminal Law | None stated |
 | [LexProof](https://github.com/muahahaha55/LexProof) | Vietnam, Law 44/2019 on alcohol harm | None stated |
+| [hukum-id-lean](https://github.com/thoriqakbar0/hukum-id-lean) | Indonesian legislation index, citation checks, and executable models for selected historical income tax, VAT and tax filing rules | Code MIT |
 
 ### Other languages and methods
 
