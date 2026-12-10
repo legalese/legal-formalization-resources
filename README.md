@@ -91,6 +91,7 @@ Found by search or sent in by their authors; not examined.
 
 | Project | What it covers | Terms |
 |---|---|---|
+| [lean-on-law](https://github.com/jaxson/lean-on-law) ([report](https://claude.ai/artifact/4r8QxNoZKu71s5VTpVHqUx), [announcement](https://x.com/jaxson/status/2130662134329536571)) | Ontario statutes and regulations: a check of their citations, with each lookup re-checked in Lean; reports 386 citations of provisions that are repealed, missing or cited at the wrong level, reviewed only by AI (as its README describes them); we have not checked them | MIT |
 | [lean-halifax-law](https://github.com/meetr1912/lean-halifax-law) | Halifax by-laws and Charter | MIT |
 | [ar-law-proofs](https://github.com/augusto-rehfeldt/ar-law-proofs) | Argentine national tax law | None stated |
 | [ley-chilena-lean](https://github.com/elcomparemaquito/ley-chilena-lean) | Chilean legislation (also Catala) | MIT |
