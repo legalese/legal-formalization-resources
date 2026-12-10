@@ -1,5 +1,9 @@
 # Legal formalization resources
 
+<p><a href="https://x.com/hillelogram/status/2130727767297884278"><img src="images/hillelogram-lean-us-law.png" width="600" alt="Post by Hillel (@hillelogram): I do not think that 100 files with computable definitions and 60,000 files with uncomputable definitions counts as having &quot;formalised US federal law&quot;. It quotes a post by Lexifina of 7 December that begins: We formalised US federal law in Lean."></a></p>
+
+Source: [Hillel (@hillelogram) on X](https://x.com/hillelogram/status/2130727767297884278).
+
 Who is putting law into formal form, what they use, and where to get the text.
 
 **Adding your own work:** see [CONTRIBUTING.md](CONTRIBUTING.md) and send a pull request.
