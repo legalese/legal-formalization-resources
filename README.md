@@ -125,6 +125,7 @@ Found by search or sent in by their authors; not examined.
 | Project | What it covers | Terms |
 |---|---|---|
 | [lean-indian-law](https://github.com/saientropy/lean-indian-law) | Indian Constitution, central and state law | Apache-2.0 |
+| [leanvidhan](https://github.com/Kuberwastaken/leanvidhan) ([site](https://leanvidhan.kuber.studio/), [announcement](https://x.com/kuberwastaken/status/2130939600399106551)) | Indian Constitution: the 1949 text replayed through all 106 amendments, rules about who must or may do what read from it by a language model, tests for amendment bills, and a cross-reference check of central Acts; reports mistakes in the printed Constitution and out-of-date references (as its README describes them); we have not checked them | Apache-2.0 |
 | [BNS-Lean-Check](https://github.com/pragyaangaur/BNS-Lean-Check) | India, Bharatiya Nyaya Sanhita 2023 | MIT |
 | [Dhaal](https://github.com/sayyadirfanali/dhaal) | India, Income Tax Act 2025 rebate and cess | MIT |
 | [jp-law-lean](https://github.com/eightman999/jp-law-lean) | Japanese statutes, citations | Apache-2.0 |
