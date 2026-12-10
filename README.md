@@ -3,6 +3,8 @@
 <p><a href="https://x.com/hillelogram/status/2130727767297884278"><img src="images/hillelogram-lean-us-law.png" width="600" alt="Post by Hillel (@hillelogram): I do not think that 100 files with computable definitions and 60,000 files with uncomputable definitions counts as having &quot;formalised US federal law&quot;. It quotes a post by Lexifina of 7 December that begins: We formalised US federal law in Lean."></a></p>
 
 Source: [Hillel (@hillelogram) on X](https://x.com/hillelogram/status/2130727767297884278).
+Posted on 9 December 2026 (date worked out from the post's id).
+lean-us-law added the decision models in its [`Logic/`](https://github.com/lexifina/lean-us-law/tree/main/Logic) directory on 10 December, after this post.
 
 Who is putting law into formal form, what they use, and where to get the text.
 
@@ -10,8 +12,9 @@ Who is putting law into formal form, what they use, and where to get the text.
 
 Checked on 9 December 2026.
 Descriptions come from each project's own pages.
-The **Level** column in the first section is our own reading of the files, at: lean-us-law `715f0c4dc`, lean-tax-models `29d07f17`, global-law `f2c98dd20ed`, lean-canadian-law `001a342`, lean-qc-law `5ae47a69`, lean-montreal-law `299bf928`, commons `c70407275`.
-We have built or tested none of the work listed under other people's names.
+The **Level** column in the first section is our own reading of the files, at: lean-us-law `07d1dc154`, lean-tax-models `29d07f17`, global-law `f2c98dd20ed`, lean-canadian-law `a6b550d`, lean-qc-law `5ae47a69`, lean-montreal-law `286f199`, commons `c70407275`.
+Levels for lean-us-law, lean-canadian-law and lean-montreal-law were re-read on 10 December 2026.
+Of the work listed under other people's names, we have built only parts of lean-us-law; its `Logic/` directory builds without errors at `07d1dc154`.
 Many of the Lean repositories are only days old, so expect change.
 A listing is not an endorsement.
 Legalese maintains this list and appears in it.
@@ -32,7 +35,7 @@ Levels: **structure** (sections, numbering, cross-references), **decisions** (ru
 
 | Repository | What it covers | Form | Level | Terms |
 |---|---|---|---|---|
-| [lean-us-law](https://github.com/lexifina/lean-us-law) | US federal and state law | Lean | Structure; rules held as labelled text | CC0 |
+| [lean-us-law](https://github.com/lexifina/lean-us-law) | US federal and state law | Lean | Structure; rules held as labelled text; small decision models with proofs for 1,143 logic faults it reports in federal law | CC0 |
 | [lean-tax-models](https://github.com/lexifina/lean-tax-models) | Tax systems of 202 countries and territories | Lean | Decisions | CC0 |
 | [lean-brazil-law](https://github.com/lexifina/lean-brazil-law) | Brazilian federal law | Lean | not examined | CC0 |
 | [lean-romania-law](https://github.com/lexifina/lean-romania-law) | Romanian law | Lean | not examined | CC0 |
@@ -45,7 +48,7 @@ Levels: **structure** (sections, numbering, cross-references), **decisions** (ru
 
 | Repository | What it covers | Form | Level | Terms |
 |---|---|---|---|---|
-| [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) | Federal Acts and regulations in English and French, and the Constitution Acts | Lean | Structure; a 63-rule pilot held as labelled text | Code MIT |
+| [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) | Federal Acts and regulations in English and French, and the Constitution Acts | Lean | Structure; a 63-rule pilot held as labelled text; benefit formulas that compute amounts, with worked cases proved, for example the Canada Workers Benefit | Code MIT |
 
 ### Quebec
 
@@ -57,7 +60,7 @@ Levels: **structure** (sections, numbering, cross-references), **decisions** (ru
 
 | Repository | What it covers | Form | Level | Terms |
 |---|---|---|---|---|
-| [hristovassilev/lean-montreal-law](https://github.com/hristovassilev/lean-montreal-law) | Montreal's catalogue of 29,962 by-laws, orders and resolutions; its housing by-law, its traffic by-law and its Charter in both languages, article by article | Lean | Structure; small decision models with proofs for heating, water use, petitions and council votes | Code MIT; source texts under their publishers' terms |
+| [hristovassilev/lean-montreal-law](https://github.com/hristovassilev/lean-montreal-law) | Montreal's catalogue of 29,962 by-laws, orders and resolutions; its housing by-law, its traffic by-law and its Charter in both languages, article by article | Lean | Structure; small decision models with proofs for nine subjects, among them traffic fines, tree permits, idling, heating, water use and council votes | Code MIT; source texts under their publishers' terms |
 
 ### Singapore
 
@@ -68,7 +71,7 @@ Levels: **structure** (sections, numbering, cross-references), **decisions** (ru
 
 ## Other formalizations
 
-Found by search; not examined.
+Found by search or sent in by their authors; not examined.
 
 ### Lean: United States
 
