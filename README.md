@@ -108,6 +108,7 @@ Found by search; not examined.
 | [polish-law-lean](https://github.com/marekkowalczyk/polish-law-lean) | Polish statutes and case law | MIT |
 | [impots-lean](https://github.com/benfavre/impots-lean) | French tax law ([site](https://impots.dev/)) | MIT |
 | [cotisations sociales](https://github.com/s5gw2wc849-lang/cotisations-sociales-et-patronales) | French payroll contributions, 2026 | None stated |
+| [legi-milei-V3](https://github.com/anonyme2704/legi-milei-V3) | French codes: a [list of faults](https://anonyme2704.github.io/legi-milei-V3/linter.html) found by script in 69 codes, such as broken cross-references and repealed bodies still cited, and 16 theorems proved with SymPy and Lean 4 about 11 codes (as its README describes them); its main work is an LLM-ranked proposal to shorten French law; we have not checked the faults | Code MIT; analyses CC-BY-4.0 |
 | [boe2lean](https://github.com/alektebel/boe2lean) | Spanish statutes, from the Workers' Statute | None stated |
 | [lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola) | Spanish Constitution | Apache-2.0 |
 | [lean-ge-law](https://github.com/arazorda/lean-ge-law) | Legislation of Georgia | None stated |
