@@ -35,6 +35,7 @@ For an entry covering several repositories, this is the first of them.
 | [hrf666666/china-tax-lean](https://github.com/hrf666666/china-tax-lean) | `13aba8995e` |
 | [IRS-Public/direct-file](https://github.com/IRS-Public/direct-file) | `e365f9f434` |
 | [James-AdaptIntel/uk-proved-rules](https://github.com/James-AdaptIntel/uk-proved-rules) | `9e8516cbd9` |
+| [jaxson/lean-on-law](https://github.com/jaxson/lean-on-law) | `3d1ff31ada` |
 | [Kuberwastaken/leanvidhan](https://github.com/Kuberwastaken/leanvidhan) | `916227780c` |
 | [kuil09/korea-constitution-lean](https://github.com/kuil09/korea-constitution-lean) | `b63952f6d4` |
 | [lexifina/lean-brazil-law](https://github.com/lexifina/lean-brazil-law) | `958ea9210a` |
@@ -61,6 +62,7 @@ For an entry covering several repositories, this is the first of them.
 | [PolicyEngine/policyengine-us](https://github.com/PolicyEngine/policyengine-us) | `ac6d63fdda` |
 | [pragyaangaur/BNS-Lean-Check](https://github.com/pragyaangaur/BNS-Lean-Check) | `7e591ca3d1` |
 | [PSLmodels/Tax-Calculator](https://github.com/PSLmodels/Tax-Calculator) | `2361a7c7f1` |
+| [richardsondx/lean-ontario-law](https://github.com/richardsondx/lean-ontario-law) | `a2ca1d571a` |
 | [s5gw2wc849-lang/cotisations-sociales-et-patronales](https://github.com/s5gw2wc849-lang/cotisations-sociales-et-patronales) | `8bdf027b61` |
 | [saientropy/lean-indian-law](https://github.com/saientropy/lean-indian-law) | `c1688a1361` |
 | [sayyadirfanali/dhaal](https://github.com/sayyadirfanali/dhaal) | `ba613691a9` |
