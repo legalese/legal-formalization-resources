@@ -279,6 +279,7 @@ A † anywhere on this page marks a link we did not open by script; it comes fro
 | [CourtListener bulk data](https://wiki.free.law/c/courtlistener/help/api/bulk-data/bulk-legal-data) | US case law | No known copyright restrictions |
 | [Caselaw Access Project](https://static.case.law/) | Published US case law | See site |
 | [Open Australian Legal Corpus](https://huggingface.co/datasets/isaacus/open-australian-legal-corpus) | Australian legislation and decisions | CC BY 4.0, with per-document licences |
+| [Licitei/leis](https://github.com/Licitei/leis) | Brazilian federal, state and municipal law as Markdown (about 230,000 texts; partial coverage), with a [list of about 600 drafting errors](https://github.com/Licitei/leis/blob/main/ERROS.md) found by script and, it says, each confirmed against the official source; also experimental Lean models of a few laws (we have not checked either) | Code MIT; law texts not under copyright |
 | [C-DBR](https://zenodo.org/records/18136147) | Consolidated German federal law | CC0 |
 | [LexGLUE](https://huggingface.co/datasets/coastalcph/lex_glue) | English legal benchmark tasks | CC BY 4.0 |
 
