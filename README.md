@@ -109,6 +109,7 @@ Found by search or sent in by their authors; not examined.
 | [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law) | Swedish statutes | CC0 |
 | [lean-norway-law](https://github.com/olebird/lean-norway-law) | Norwegian laws and central regulations | CC0 |
 | [lean-dutch-law](https://github.com/degrootruben/lean-dutch-law) ([announcement](https://x.com/rubenpdegroot/status/2130926185865674785)) | Dutch national regulations and treaties in force on 9 December 2026: their structure and cross-references; reports 1,079 references that point at nothing (as its README describes them); we have not checked them | Code MIT; source data CC0 |
+| [dvns-law](https://github.com/dg996/dvns-law) ([report](https://dovevannoinostrisoldi.com/studi/dvns-law), [announcement](https://x.com/dom_gag_96/status/2130686408608162082)) | Italian national and regional law from 1861: structure and cross-references; reports 1,658 errors, mostly references to repealed provisions, each with a Lean theorem, of which it marks 1,054 certain and 604 probable (as its README describes them); we have not checked them | Code MIT; data CC BY 4.0 |
 | [pllex](https://github.com/ok-co/pllex) | Polish statutes | None stated |
 | [nomystria](https://github.com/michalasobczak/nomystria-polskie-prawo-lean) | Polish Constitution and statutes | None stated |
 | [polish-law-lean](https://github.com/marekkowalczyk/polish-law-lean) | Polish statutes and case law | MIT |
