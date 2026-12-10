@@ -108,6 +108,7 @@ Found by search or sent in by their authors; not examined.
 | [lean-ch-law](https://github.com/swissspidy/lean-ch-law) | Swiss federal acts and ordinances | Apache-2.0 |
 | [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law) | Swedish statutes | CC0 |
 | [lean-norway-law](https://github.com/olebird/lean-norway-law) | Norwegian laws and central regulations | CC0 |
+| [lean-dutch-law](https://github.com/degrootruben/lean-dutch-law) ([announcement](https://x.com/rubenpdegroot/status/2130926185865674785)) | Dutch national regulations and treaties in force on 9 December 2026: their structure and cross-references; reports 1,079 references that point at nothing (as its README describes them); we have not checked them | Code MIT; source data CC0 |
 | [pllex](https://github.com/ok-co/pllex) | Polish statutes | None stated |
 | [nomystria](https://github.com/michalasobczak/nomystria-polskie-prawo-lean) | Polish Constitution and statutes | None stated |
 | [polish-law-lean](https://github.com/marekkowalczyk/polish-law-lean) | Polish statutes and case law | MIT |
