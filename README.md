@@ -50,7 +50,7 @@ Levels: **structure** (sections, numbering, cross-references), **decisions** (ru
 
 | Repository | What it covers | Form | Level | Terms |
 |---|---|---|---|---|
-| [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) | Federal Acts and regulations in English and French, and the Constitution Acts | Lean | Structure; a 63-rule pilot held as labelled text; benefit formulas that compute amounts, with worked cases proved, for example the Canada Workers Benefit | Code MIT |
+| [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) ([site](https://law.nshipyard.com), [announcement](https://x.com/RichardsonDx/status/2130785268227858897)) | Federal Acts and regulations in English and French, and the Constitution Acts | Lean | Structure; a 63-rule pilot held as labelled text; benefit formulas that compute amounts, with worked cases proved, for example the Canada Workers Benefit | Code MIT |
 
 ### Quebec
 
