@@ -14,8 +14,8 @@ Who is putting law into formal form, what they use, and where to get the text.
 
 Checked on 9 December 2026.
 Descriptions come from each project's own pages.
-The **Level** column in the first section is our own reading of the files, at: lean-us-law `07d1dc154`, lean-tax-models `29d07f17`, global-law `f2c98dd20ed`, lean-canadian-law `a6b550d`, lean-qc-law `5ae47a69`, lean-montreal-law `286f199`, commons `c70407275`.
-Levels for lean-us-law, lean-canadian-law and lean-montreal-law were re-read on 10 December 2026.
+The **Level** column in the first section is our own reading of the files, at: lean-us-law `07d1dc154`, lean-tax-models `29d07f17`, global-law `f2c98dd20ed`, lean-canadian-law `a6b550d`, lean-qc-law `5ae47a69`, lean-montreal-law `286f199`, austrian-law-lean `18916d8`, commons `c70407275`.
+Levels for lean-us-law, lean-canadian-law and lean-montreal-law were re-read, and austrian-law-lean first read, on 10 December 2026.
 Of the work listed under other people's names, we have built only parts of lean-us-law; its `Logic/` directory builds without errors at `07d1dc154`.
 Many of the Lean repositories are only days old, so expect change.
 A listing is not an endorsement.
@@ -64,6 +64,12 @@ Levels: **structure** (sections, numbering, cross-references), **decisions** (ru
 |---|---|---|---|---|
 | [hristovassilev/lean-montreal-law](https://github.com/hristovassilev/lean-montreal-law) | Montreal's catalogue of 29,962 by-laws, orders and resolutions; its housing by-law, its traffic by-law and its Charter in both languages, article by article | Lean | Structure; small decision models with proofs for nine subjects, among them traffic fines, tree permits, idling, heating, water use and council votes | Code MIT; source texts under their publishers' terms |
 
+### Austria
+
+| Repository | What it covers | Form | Level | Terms |
+|---|---|---|---|---|
+| [haraldschilly/austrian-law-lean](https://github.com/haraldschilly/austrian-law-lean) | Selected provisions of over 500 Austrian federal and state laws and regulations, in German. It lists 177 findings about the law, not all of them faults, and has a register that sorts 11 findings by type of problem, six of them ambiguities. Its paper says language models write its reviews, and we saw no count of findings checked by a person; we have not checked them | Lean | Decisions, with theorems about them, for example income tax, shares of an estate and whether a deadline was met | Code Apache-2.0; quoted law text CC BY 4.0 |
+
 ### Singapore
 
 | Repository | What it covers | Form | Level | Terms |
@@ -104,7 +110,6 @@ Found by search or sent in by their authors; not examined.
 |---|---|---|
 | [uk-law-as-lean](https://github.com/alecgard/uk-law-as-lean) | UK social security Acts and Universal Credit Regulations | None stated |
 | [uk-tax-lean](https://github.com/devitltduk/uk-tax-lean) | UK tax and benefits, 2026-27 | None stated |
-| [austrian-law-lean](https://github.com/haraldschilly/austrian-law-lean) | Austrian law | Apache-2.0 |
 | [lean-ch-law](https://github.com/swissspidy/lean-ch-law) | Swiss federal acts and ordinances | Apache-2.0 |
 | [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law) | Swedish statutes | CC0 |
 | [lean-norway-law](https://github.com/olebird/lean-norway-law) | Norwegian laws and central regulations | CC0 |
