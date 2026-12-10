@@ -130,7 +130,7 @@ Found by search or sent in by their authors; not examined.
 | [leanvidhan](https://github.com/Kuberwastaken/leanvidhan) ([site](https://leanvidhan.kuber.studio/), [announcement](https://x.com/kuberwastaken/status/2130939600399106551)) | Indian Constitution: the 1949 text replayed through all 106 amendments, rules about who must or may do what read from it by a language model, tests for amendment bills, and a cross-reference check of central Acts; reports mistakes in the printed Constitution and out-of-date references (as its README describes them); we have not checked them | Apache-2.0 |
 | [BNS-Lean-Check](https://github.com/pragyaangaur/BNS-Lean-Check) | India, Bharatiya Nyaya Sanhita 2023 | MIT |
 | [Dhaal](https://github.com/sayyadirfanali/dhaal) | India, Income Tax Act 2025 rebate and cess | MIT |
-| [jp-law-lean](https://github.com/eightman999/jp-law-lean) | Japanese statutes, citations | Apache-2.0 |
+| [jp-law-lean](https://github.com/eightman999/jp-law-lean) ([announcement](https://x.com/eightman999/status/2130693243033768305)) | 9,582 Japanese national laws and regulations in force: structure and cross-references; reports 63,524 broken references, of which two AI readings confirmed 231 as errors in the law (as its README describes them); we have not checked them | Apache-2.0 |
 | [jp-law-verification](https://github.com/takanotaiga/jp-law-verification-) | Japanese law, structure and citations | None stated |
 | [japan-tax-law-lean](https://github.com/Unjuno/japan-tax-law-lean) | Japanese tax law | MIT |
 | [lawean](https://github.com/bokuweb/lawean) | Japanese amending laws | PolyForm Noncommercial 1.0.0 |
