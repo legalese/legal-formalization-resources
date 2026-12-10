@@ -8,6 +8,8 @@ lean-us-law added the decision models in its [`Logic/`](https://github.com/lexif
 
 Who is putting law into formal form, what they use, and where to get the text.
 
+**Want to encode your country's law?** [Here is how to do it, in Lean and in L4](CONTRIBUTING.md#encoding-a-body-of-law).
+
 **Adding your own work:** see [CONTRIBUTING.md](CONTRIBUTING.md) and send a pull request.
 
 Checked on 9 December 2026.
@@ -313,8 +315,10 @@ Further reading:
 
 ## Coming soon
 
+You can already do both encodings by following [the contributor guide](CONTRIBUTING.md#encoding-a-body-of-law): the L4 half has a skill, and the Lean half points at other people's public pipelines.
+
 **Not yet written.**
-We will publish a skill, instructions that an AI agent can follow, for the pipeline that encodes law into Lean and into L4:
+We will publish one skill, instructions that an AI agent can follow, for the whole pipeline into Lean and into L4:
 
 1. **Get the text:** optionally scrape an official source, within its terms, or download one of Lexifina's per-country repositories.
 2. **Read it** into plain structured data that is tied to no particular tool.
