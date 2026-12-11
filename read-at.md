@@ -2,7 +2,7 @@
 
 The commit of each repository that was read on 10 December 2026 to give its entry a Level.
 For an entry covering several repositories, this is the first of them.
-CoyStan/lean-mexican-law was read on 11 December 2026.
+CoyStan/lean-mexican-law and mfurkanakinci/lean-turkish-law were read on 11 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -50,6 +50,7 @@ CoyStan/lean-mexican-law was read on 11 December 2026.
 | [marekkowalczyk/polish-law-lean](https://github.com/marekkowalczyk/polish-law-lean) | `d23d5ddbbd` |
 | [meetr1912/lean-halifax-law](https://github.com/meetr1912/lean-halifax-law) | `75a2e258d0` |
 | [mehdievaltimes/legalean](https://github.com/mehdievaltimes/legalean) | `1d82346fc4` |
+| [mfurkanakinci/lean-turkish-law](https://github.com/mfurkanakinci/lean-turkish-law) | `5fe79235c0` |
 | [MicaelZaretsky/rflaw](https://github.com/MicaelZaretsky/rflaw) | `43b8666440` |
 | [michalasobczak/nomystria-polskie-prawo-lean](https://github.com/michalasobczak/nomystria-polskie-prawo-lean) | `71f15ee45a` |
 | [MLanguage/mlang](https://github.com/MLanguage/mlang) | `66f6b37308` |

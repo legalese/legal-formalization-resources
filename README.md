@@ -81,7 +81,7 @@ Levels: **structure** (sections, numbering, cross-references), **decisions** (ru
 
 Found by search or sent in by their authors.
 On 10 December 2026 we read each of these that we could reach, by search and sample, to give it a Level.
-We read lean-mexican-law the same way on 11 December 2026.
+We read lean-mexican-law and lean-turkish-law the same way on 11 December 2026.
 We built none of them and checked none of the faults any of them reports.
 The commit read for each is in [read-at.md](read-at.md).
 
@@ -134,6 +134,7 @@ The commit read for each is in [read-at.md](read-at.md).
 | [lean-ge-law](https://github.com/arazorda/lean-ge-law) | Legislation of Georgia | Not examined: we could not reach it | None stated |
 | [konflikt-lesarten](https://github.com/MaCeeeee/konflikt-lesarten) | Whether the AI Act's log-keeping duty (art 26(6)) clashes with the GDPR right to erasure (art 17(1)), as four yes-or-no questions of interpretation. It concludes they do not, if both texts' exception clauses are given effect | Decisions; a single small model, computing the outcome under each of 16 readings | MIT |
 | [RFLaw](https://github.com/MicaelZaretsky/rflaw) | Russian tax, child-benefit and housing-subsidy calculations, commencement dates and rule-conflict checks | Decisions; tax, benefit and subsidy calculations, with theorems about them | MIT |
+| [lean-turkish-law](https://github.com/mfurkanakinci/lean-turkish-law) ([site](https://derleme.mfurkan.dev/en/), [announcement](https://x.com/mfurkan_akinci/status/2131076074482057365)) | Turkish law: cross-references across 949 laws and decrees and 9,451 regulations and other instruments, and calculators for court deadlines, criminal sentences, severance pay, income tax, pensions and inheritance. Reports 904 mentions of repealed laws, and some impossible dates, such as one in month 16. It says 40 cases were checked by hand, and that in a sample of 15 raw scan flags only 4 were real faults. We have not checked them | Decisions, with theorems about them; also a cross-reference graph | MIT |
 
 ### Lean: Asia
 
