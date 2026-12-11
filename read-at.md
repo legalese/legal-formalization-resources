@@ -2,6 +2,7 @@
 
 The commit of each repository that was read on 10 December 2026 to give its entry a Level.
 For an entry covering several repositories, this is the first of them.
+CoyStan/lean-mexican-law was read on 11 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -20,6 +21,7 @@ For an entry covering several repositories, this is the first of them.
 | [bryanquocle/food-law-lean](https://github.com/bryanquocle/food-law-lean) | `9a4576bbc3` |
 | [CatalaLang/catala-examples](https://github.com/CatalaLang/catala-examples) | `7a54cf7ab4` |
 | [Coeternal-LLC/law-dsl](https://github.com/Coeternal-LLC/law-dsl) | `42f9188d2c` |
+| [CoyStan/lean-mexican-law](https://github.com/CoyStan/lean-mexican-law) | `fe19fe9702` |
 | [craneq-io/engine](https://github.com/craneq-io/engine) | `b3588eb822` |
 | [dapreco/daprecokb](https://github.com/dapreco/daprecokb) | `171dbccb62` |
 | [degrootruben/lean-dutch-law](https://github.com/degrootruben/lean-dutch-law) | `dd815581d7` |
