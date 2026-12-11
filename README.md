@@ -167,7 +167,7 @@ Found by search or sent in by their authors; not examined.
 | [SARA](https://nlp.jhu.edu/law/sara/) | US federal tax provisions | Prolog | See site |
 | [DAPRECO knowledge base](https://github.com/dapreco/daprecokb) | GDPR | LegalRuleML | None stated |
 | [GDPR in Akoma Ntoso and LegalRuleML](https://github.com/grantcv1/eu-gdpr-2016-679) | GDPR | Akoma Ntoso, LegalRuleML | MIT |
-| [uk-proved-rules](https://github.com/James-AdaptIntel/uk-proved-rules) | UK copyright duration and Carer's Allowance | Bend | MIT |
+| [uk-proved-rules](https://github.com/James-AdaptIntel/uk-proved-rules) ([site](https://provedrules.com/)) | Eight UK rules, among them copyright duration, the Carer's Allowance earnings limit, card and loan purchase claims, payment scam reimbursement and motor finance redress; claims proved by machine, with no specialist review of the readings yet (as its README says) | Bend 2, rechecked in Lean | MIT |
 | [Axeyum rules as code](https://axeyum.com/rules-as-code) | 18 USC §1030 | Rules and SMT | Apache-2.0 |
 | [Accord template library](https://github.com/accordproject/cicero-template-library) | Contract clauses | Accord | Apache-2.0 |
 
