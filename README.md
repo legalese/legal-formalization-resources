@@ -310,6 +310,7 @@ The structural Lean encodings listed above are graphs of this kind too: they rec
 | [nibzard/nn-ingest](https://github.com/nibzard/nn-ingest) | A crawler for Croatia's official gazette, *Narodne novine*, from 1990, that records which acts amend, change, repeal or are based on which | Legislation | Code: none stated |
 | [Narodne Novine Metadata Graph](https://huggingface.co/datasets/nibzard/narodne-novine-metadata-graph) | nn-ingest's published snapshot: 97,012 acts and 37,183 links, 1990 to 2026 | Legislation | "Other" on the dataset card |
 | [CourtListener Citations Map](https://wiki.free.law/c/courtlistener/help/api/bulk-data/bulk-legal-data) | A table of which US court opinion cites which, and how deeply, in the bulk data | Case law | No known copyright restrictions |
+| [lean-caselaw](https://github.com/CarterCole/lean-caselaw) | Texas decisions from CourtListener's bulk data of 30 September 2026, as Lean 4 data: 703 courts, 635,896 cases and 3,769,943 citations from one Texas case to another, each kernel-checked to name a case in the data. Also 556,736 citations of Texas statute sections, not yet checked against the statutes | Case law | MIT |
 
 ## Responsible disclosure for legal bug hunts
 
