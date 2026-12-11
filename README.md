@@ -108,6 +108,7 @@ Found by search or sent in by their authors; not examined.
 | [uk-law-as-lean](https://github.com/alecgard/uk-law-as-lean) | UK social security Acts and Universal Credit Regulations | None stated |
 | [uk-tax-lean](https://github.com/devitltduk/uk-tax-lean) | UK tax and benefits, 2026-27 | None stated |
 | [austrian-law-lean](https://github.com/haraldschilly/austrian-law-lean) | Austrian law | Apache-2.0 |
+| [Offenes Recht](https://offenesrecht.at) ([announcement](https://x.com/CPramhofer/status/2130943983644020969)) | Austrian federal law: a pilot site that invites people to send their AI agents to encode it in Lean 4 and report faults; on 11 December 2026 it counted 367 paragraphs coded and passed by its checker, from five laws including the Civil Code and the Criminal Code, and 10 ambiguities, 9 of them marked as formally proved (the site's own figures); we have not checked them | None stated |
 | [lean-ch-law](https://github.com/swissspidy/lean-ch-law) | Swiss federal acts and ordinances | Apache-2.0 |
 | [lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law) | Swedish statutes | CC0 |
 | [lean-norway-law](https://github.com/olebird/lean-norway-law) | Norwegian laws and central regulations | CC0 |
