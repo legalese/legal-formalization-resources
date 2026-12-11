@@ -53,13 +53,6 @@ In short, open [Claude Code](https://claude.com/claude-code), which needs a paid
 /plugin install l4-computational-law@legalese
 ```
 
-If the second command fails with `Permission denied (publickey)`, your computer has no SSH key set up with GitHub.
-Run this once in a terminal, then try again:
-
-```
-git config --global url."https://github.com/".insteadOf "git@github.com:"
-```
-
 Then ask for the whole job, naming your law:
 
 > Encode the Interpretation Act of Malaysia for the L4 Commons, solo, with the `encoding-a-subject` skill, from the seat of the individual the law applies to, and finish with a pull request to legalese/commons.
