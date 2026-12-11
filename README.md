@@ -146,6 +146,12 @@ Found by search or sent in by their authors; not examined.
 | [LexProof](https://github.com/muahahaha55/LexProof) | Vietnam, Law 44/2019 on alcohol harm | None stated |
 | [hukum-id-lean](https://github.com/thoriqakbar0/hukum-id-lean) | Indonesian legislation index, citation checks, and executable models for selected historical income tax, VAT and tax filing rules | Code MIT |
 
+### Lean: Platform rules and documentation
+
+| Project | What it covers | Terms |
+|---|---|---|
+| [lean-roblox-creator-docs](https://github.com/Vikmanou/lean-roblox-creator-docs) | Roblox Creator Hub documentation: its structure and API references, and the fee, payout, paid random item and age-rating rules it states | Code MIT; docs CC-BY-4.0 |
+
 ### Other languages and methods
 
 | Project | What it covers | Form | Terms |
