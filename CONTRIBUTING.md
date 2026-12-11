@@ -63,7 +63,6 @@ A copy of that fork takes about 1.5 GB of disk.
 The skill is meant to install the L4 compiler, gather the official text, encode it with citations, test it and open a pull request from your fork.
 It also recommends having a fresh session test the encoding independently; if you skip that, say so in your pull request.
 Nobody outside our team has taken that route yet, so expect rough edges and please [tell us where it breaks](https://github.com/legalese/commons/issues).
-(Parts of the skill still call the repository `canon`, its old name.)
 
 The compiler installer covers Apple-silicon Macs and x86-64 Linux.
 On Windows you install the compiler by hand.
