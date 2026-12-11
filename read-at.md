@@ -3,7 +3,7 @@
 The commit of each repository that was read on 10 December 2026 to give its entry a Level.
 For an entry covering several repositories, this is the first of them.
 CoyStan/lean-mexican-law and mfurkanakinci/lean-turkish-law were read on 11 December 2026.
-cgarciae/lean-colombian-law was read on 12 December 2026.
+cgarciae/lean-colombian-law and docceri/finnishlawlean were read on 12 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -29,6 +29,7 @@ cgarciae/lean-colombian-law was read on 12 December 2026.
 | [degrootruben/lean-dutch-law](https://github.com/degrootruben/lean-dutch-law) | `dd815581d7` |
 | [devitltduk/uk-tax-lean](https://github.com/devitltduk/uk-tax-lean) | `e44981ef1f` |
 | [dg996/dvns-law](https://github.com/dg996/dvns-law) | `14ce7ca3ed` |
+| [docceri/finnishlawlean](https://github.com/docceri/finnishlawlean) | `079e8f8041` |
 | [eightman999/jp-law-lean](https://github.com/eightman999/jp-law-lean) | `5728cf5677` |
 | [elcomparemaquito/ley-chilena-lean](https://github.com/elcomparemaquito/ley-chilena-lean) | `f671a1ed84` |
 | [franklinbaldo/leandro](https://github.com/franklinbaldo/leandro) | `133e6d03b0` |
