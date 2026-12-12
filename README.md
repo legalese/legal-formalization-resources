@@ -360,6 +360,7 @@ A † anywhere on this page marks a link we did not open by script; it comes fro
 | [SEC EDGAR](https://www.sec.gov/developer)† | US securities filings | Free, with fair-access limits |
 | [lexifina/global-law](https://github.com/lexifina/global-law) | Git histories of law, one repository per jurisdiction or court, for example [singapore-law](https://github.com/lexifina/singapore-law), [singapore-caselaw](https://github.com/lexifina/singapore-caselaw), [israel-law](https://github.com/lexifina/israel-law) | Each repository states its own terms |
 | [Legalize](https://github.com/legalize-dev/legalize) | National laws as Markdown with git history | Code MIT; text terms vary |
+| [sefer-hachukim/laws](https://github.com/sefer-hachukim/laws) ([site](https://knesset.live)) | Israel's statute book as a git repository: 1,088 laws in force or not yet in force, one Markdown file each, and the bills of the 26th Knesset as pull requests (773 open on 13 December 2026) that follow each bill from tabling to publication. Law text from the Open Law Book on Hebrew Wikisource, bill data from Knesset records. The README says it is built automatically, with no wording, editing or summary by a person or model, and that it is not the official text | CC BY-SA 4.0 per its LICENSE; GitHub reports NOASSERTION |
 
 ### Official sources
 
