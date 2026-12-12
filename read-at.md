@@ -3,7 +3,7 @@
 The commit of each repository that was read on 10 December 2026 to give its entry a Level.
 For an entry covering several repositories, this is the first of them.
 CoyStan/lean-mexican-law and mfurkanakinci/lean-turkish-law were read on 11 December 2026.
-cgarciae/lean-colombian-law and docceri/finnishlawlean were read on 12 December 2026.
+cgarciae/lean-colombian-law, docceri/finnishlawlean and mancap314/swiss-law-audit were read on 12 December 2026.
 swissspidy/lean-ch-law was read again on 12 December 2026.
 
 | Repository | Commit |
@@ -51,6 +51,7 @@ swissspidy/lean-ch-law was read again on 12 December 2026.
 | [lexifina/tax-code-search](https://github.com/lexifina/tax-code-search) | `da575c73cb` |
 | [liyiliuxingyu/china-criminal-law-formalization](https://github.com/liyiliuxingyu/china-criminal-law-formalization) | `5361d789da` |
 | [MaCeeeee/konflikt-lesarten](https://github.com/MaCeeeee/konflikt-lesarten) | `2955b8d7cf` |
+| [mancap314/swiss-law-audit](https://github.com/mancap314/swiss-law-audit) | `0693096cdd` |
 | [marekkowalczyk/polish-law-lean](https://github.com/marekkowalczyk/polish-law-lean) | `d23d5ddbbd` |
 | [meetr1912/lean-halifax-law](https://github.com/meetr1912/lean-halifax-law) | `75a2e258d0` |
 | [mehdievaltimes/legalean](https://github.com/mehdievaltimes/legalean) | `1d82346fc4` |
