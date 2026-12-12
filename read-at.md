@@ -6,6 +6,7 @@ CoyStan/lean-mexican-law and mfurkanakinci/lean-turkish-law were read on 11 Dece
 cgarciae/lean-colombian-law, docceri/finnishlawlean, mancap314/swiss-law-audit, jyrkialakuijala/swisslaw-lean, pCwOrM/lean-tr-law, mfurkanakinci/lean-echr and microchipgnu/portugalean were read on 12 December 2026.
 swissspidy/lean-ch-law and pCwOrM/lean-tr-law were read again on 12 December 2026.
 The 83 repositories added on 12 December 2026 from the list in lszoszk/lean-law-map were read on that day.
+crafter-research/leyes-pe was read on 13 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -38,6 +39,7 @@ The 83 repositories added on 12 December 2026 from the list in lszoszk/lean-law-
 | [CodeBBakGoSu/krlaw](https://github.com/CodeBBakGoSu/krlaw) | `e1b51c5620` |
 | [Coeternal-LLC/law-dsl](https://github.com/Coeternal-LLC/law-dsl) | `42f9188d2c` |
 | [CoyStan/lean-mexican-law](https://github.com/CoyStan/lean-mexican-law) | `fe19fe9702` |
+| [crafter-research/leyes-pe](https://github.com/crafter-research/leyes-pe) | `6d60f72714` |
 | [craneq-io/engine](https://github.com/craneq-io/engine) | `b3588eb822` |
 | [CyrusNuevoDia/lean-san-francisco-law](https://github.com/CyrusNuevoDia/lean-san-francisco-law) | `23f11af4d5` |
 | [CyrusNuevoDia/lean-toronto-law](https://github.com/CyrusNuevoDia/lean-toronto-law) | `54a9348460` |
