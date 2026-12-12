@@ -3,7 +3,7 @@
 The commit of each repository that was read on 10 December 2026 to give its entry a Level.
 For an entry covering several repositories, this is the first of them.
 CoyStan/lean-mexican-law and mfurkanakinci/lean-turkish-law were read on 11 December 2026.
-cgarciae/lean-colombian-law, docceri/finnishlawlean and mancap314/swiss-law-audit were read on 12 December 2026.
+cgarciae/lean-colombian-law, docceri/finnishlawlean, mancap314/swiss-law-audit and jyrkialakuijala/swisslaw-lean were read on 12 December 2026.
 swissspidy/lean-ch-law was read again on 12 December 2026.
 
 | Repository | Commit |
@@ -42,6 +42,7 @@ swissspidy/lean-ch-law was read again on 12 December 2026.
 | [IRS-Public/direct-file](https://github.com/IRS-Public/direct-file) | `e365f9f434` |
 | [James-AdaptIntel/uk-proved-rules](https://github.com/James-AdaptIntel/uk-proved-rules) | `9e8516cbd9` |
 | [jaxson/lean-on-law](https://github.com/jaxson/lean-on-law) | `3d1ff31ada` |
+| [jyrkialakuijala/swisslaw-lean](https://github.com/jyrkialakuijala/swisslaw-lean) | `464e3783c2` |
 | [Kuberwastaken/leanvidhan](https://github.com/Kuberwastaken/leanvidhan) | `916227780c` |
 | [kuil09/korea-constitution-lean](https://github.com/kuil09/korea-constitution-lean) | `b63952f6d4` |
 | [lexifina/lean-brazil-law](https://github.com/lexifina/lean-brazil-law) | `958ea9210a` |
