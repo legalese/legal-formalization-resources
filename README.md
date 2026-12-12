@@ -259,6 +259,12 @@ The commit read for each is in [read-at.md](read-at.md).
 | [lean-treaty-law](https://github.com/aperswal/lean-treaty-law) ([announcement](https://x.com/adiperswal/status/2131206701286346775)) | The UN Treaty Series: 16,206 treaties from 3,224 volumes, read from PDF text, each as Lean data listing its articles and the articles it cites. Reports 37,342 internal references checked, in 8,171 treaties its parser judged readable, and 8 that point at nothing. It says the author read all eight against the scanned pages and found them real; we saw no other reviewer named. It says treaties its parser was unsure of were left unchecked. We have not checked them | Structure; articles and internal references as Lean data; only a small Lean library is committed and scripts generate the treaty shards | Apache-2.0 |
 | [lean-usmca](https://github.com/santiberis/lean-usmca) | Six parts of the USMCA / T-MEC modelled by hand in Lean: automotive rules of origin, investment dispute sunset, digital trade, the rapid-response labour mechanism, state-to-state dispute settlement, and the 2026 joint review and sunset. 59 theorems in six files (counted). It says there is no `sorry`, no `native_decide` and no custom axiom, and that it makes no claim to settle disputed facts. It reports no faults. We have not checked the axiom claim | Decisions, with theorems about them; hand-written models of six chapters, no source text | MIT |
 
+### Lean: Platform rules and documentation
+
+| Project | What it covers | Terms |
+|---|---|---|
+| [lean-roblox-creator-docs](https://github.com/Vikmanou/lean-roblox-creator-docs) | Roblox Creator Hub documentation: its structure and API references, and the fee, payout, paid random item and age-rating rules it states | Code MIT; docs CC-BY-4.0 |
+
 ### Other languages and methods
 
 | Project | What it covers | Form | Level | Terms |
