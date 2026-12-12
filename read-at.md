@@ -5,9 +5,11 @@ For an entry covering several repositories, this is the first of them.
 CoyStan/lean-mexican-law and mfurkanakinci/lean-turkish-law were read on 11 December 2026.
 cgarciae/lean-colombian-law, docceri/finnishlawlean, mancap314/swiss-law-audit, jyrkialakuijala/swisslaw-lean, pCwOrM/lean-tr-law, mfurkanakinci/lean-echr and microchipgnu/portugalean were read on 12 December 2026.
 swissspidy/lean-ch-law and pCwOrM/lean-tr-law were read again on 12 December 2026.
+The 28 repositories added on 12 December 2026 from the list in lszoszk/lean-law-map were read on that day.
 
 | Repository | Commit |
 |---|---|
+| [0hEve/lean-german-law](https://github.com/0hEve/lean-german-law) | `0bdc8a4aad` |
 | [accordproject/cicero-template-library](https://github.com/accordproject/cicero-template-library) | `89d82efc87` |
 | [ai-yang/china-law-lean-atlas](https://github.com/ai-yang/china-law-lean-atlas) | `6e1790592b` |
 | [alecgard/uk-law-as-lean](https://github.com/alecgard/uk-law-as-lean) | `65ca4ef653` |
@@ -23,6 +25,7 @@ swissspidy/lean-ch-law and pCwOrM/lean-tr-law were read again on 12 December 202
 | [bryanquocle/food-law-lean](https://github.com/bryanquocle/food-law-lean) | `9a4576bbc3` |
 | [CatalaLang/catala-examples](https://github.com/CatalaLang/catala-examples) | `7a54cf7ab4` |
 | [cgarciae/lean-colombian-law](https://github.com/cgarciae/lean-colombian-law) | `3b3d5d4b54` |
+| [CodeBBakGoSu/krlaw](https://github.com/CodeBBakGoSu/krlaw) | `e1b51c5620` |
 | [Coeternal-LLC/law-dsl](https://github.com/Coeternal-LLC/law-dsl) | `42f9188d2c` |
 | [CoyStan/lean-mexican-law](https://github.com/CoyStan/lean-mexican-law) | `fe19fe9702` |
 | [craneq-io/engine](https://github.com/craneq-io/engine) | `b3588eb822` |
@@ -31,8 +34,12 @@ swissspidy/lean-ch-law and pCwOrM/lean-tr-law were read again on 12 December 202
 | [devitltduk/uk-tax-lean](https://github.com/devitltduk/uk-tax-lean) | `e44981ef1f` |
 | [dg996/dvns-law](https://github.com/dg996/dvns-law) | `14ce7ca3ed` |
 | [docceri/finnishlawlean](https://github.com/docceri/finnishlawlean) | `079e8f8041` |
+| [dsanchezp18/leyes-ecuador-lean](https://github.com/dsanchezp18/leyes-ecuador-lean) | `c85994cd03` |
+| [dtsbourg/fr-law-formal](https://github.com/dtsbourg/fr-law-formal) | `457b01c9cb` |
 | [eightman999/jp-law-lean](https://github.com/eightman999/jp-law-lean) | `5728cf5677` |
 | [elcomparemaquito/ley-chilena-lean](https://github.com/elcomparemaquito/ley-chilena-lean) | `f671a1ed84` |
+| [EytanRozenblum/loi_francaise_lean](https://github.com/EytanRozenblum/loi_francaise_lean) | `7cddfc397c` |
+| [Fink692/Lean-Law](https://github.com/Fink692/Lean-Law) | `e62d6d6ffe` |
 | [franklinbaldo/leandro](https://github.com/franklinbaldo/leandro) | `133e6d03b0` |
 | [grantcv1/eu-gdpr-2016-679](https://github.com/grantcv1/eu-gdpr-2016-679) | `3bae6a442d` |
 | [grootstebozewolf/nl-law-rocq](https://github.com/grootstebozewolf/nl-law-rocq) | `d298c25d60` |
@@ -42,18 +49,29 @@ swissspidy/lean-ch-law and pCwOrM/lean-tr-law were read again on 12 December 202
 | [IRS-Public/direct-file](https://github.com/IRS-Public/direct-file) | `e365f9f434` |
 | [James-AdaptIntel/uk-proved-rules](https://github.com/James-AdaptIntel/uk-proved-rules) | `9e8516cbd9` |
 | [jaxson/lean-on-law](https://github.com/jaxson/lean-on-law) | `3d1ff31ada` |
+| [johnb8005/lean-swiss-law](https://github.com/johnb8005/lean-swiss-law) | `7e4ed5b977` |
+| [JUCK-Kurohasu/law-jp-lean](https://github.com/JUCK-Kurohasu/law-jp-lean) | `f59f54f2e5` |
 | [jyrkialakuijala/swisslaw-lean](https://github.com/jyrkialakuijala/swisslaw-lean) | `464e3783c2` |
+| [kaminskypavel/lean-israeli-law](https://github.com/kaminskypavel/lean-israeli-law) | `48385812e2` |
+| [klaw-lean4/klaw-lean4](https://github.com/klaw-lean4/klaw-lean4) | `7f4639a624` |
 | [Kuberwastaken/leanvidhan](https://github.com/Kuberwastaken/leanvidhan) | `916227780c` |
 | [kuil09/korea-constitution-lean](https://github.com/kuil09/korea-constitution-lean) | `b63952f6d4` |
+| [l0cka/lean-aus-law](https://github.com/l0cka/lean-aus-law) | `d203d72efe` |
+| [lean-cn-law/lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) | `268e8ef244` |
 | [lexifina/lean-brazil-law](https://github.com/lexifina/lean-brazil-law) | `958ea9210a` |
 | [lexifina/lean-romania-law](https://github.com/lexifina/lean-romania-law) | `70dd4698d0` |
 | [lexifina/tax-calculator-benchmarks](https://github.com/lexifina/tax-calculator-benchmarks) | `775bb40217` |
 | [lexifina/tax-calculator-search](https://github.com/lexifina/tax-calculator-search) | `f9f7c9d3f7` |
 | [lexifina/tax-code-search](https://github.com/lexifina/tax-code-search) | `da575c73cb` |
 | [liyiliuxingyu/china-criminal-law-formalization](https://github.com/liyiliuxingyu/china-criminal-law-formalization) | `5361d789da` |
+| [ls-lorenzo97/lean-italian-law](https://github.com/ls-lorenzo97/lean-italian-law) | `11e9c269d5` |
 | [MaCeeeee/konflikt-lesarten](https://github.com/MaCeeeee/konflikt-lesarten) | `2955b8d7cf` |
+| [madeyexz/taiwan-law-lean](https://github.com/madeyexz/taiwan-law-lean) | `d6cf2d947f` |
 | [mancap314/swiss-law-audit](https://github.com/mancap314/swiss-law-audit) | `0693096cdd` |
 | [marekkowalczyk/polish-law-lean](https://github.com/marekkowalczyk/polish-law-lean) | `d23d5ddbbd` |
+| [maria-rcks/chiLEAN](https://github.com/maria-rcks/chiLEAN) | `5199d14b96` |
+| [matanpaul/lean-israel-law](https://github.com/matanpaul/lean-israel-law) | `492a0f6688` |
+| [mateuszkardas/polish-law-lean](https://github.com/mateuszkardas/polish-law-lean) | `1ab453a056` |
 | [meetr1912/lean-halifax-law](https://github.com/meetr1912/lean-halifax-law) | `75a2e258d0` |
 | [mehdievaltimes/legalean](https://github.com/mehdievaltimes/legalean) | `1d82346fc4` |
 | [mfurkanakinci/lean-echr](https://github.com/mfurkanakinci/lean-echr) | `80435e6979` |
@@ -62,8 +80,10 @@ swissspidy/lean-ch-law and pCwOrM/lean-tr-law were read again on 12 December 202
 | [michalasobczak/nomystria-polskie-prawo-lean](https://github.com/michalasobczak/nomystria-polskie-prawo-lean) | `71f15ee45a` |
 | [microchipgnu/portugalean](https://github.com/microchipgnu/portugalean) | `50f6e95d66` |
 | [MLanguage/mlang](https://github.com/MLanguage/mlang) | `66f6b37308` |
+| [modikalch42-oss/uk-lean-formalation](https://github.com/modikalch42-oss/uk-lean-formalation) | `f36d13d54c` |
 | [muahahaha55/LexProof](https://github.com/muahahaha55/LexProof) | `51cf2d0b8e` |
 | [NederlandseDigitaleDienst/regelrecht](https://github.com/NederlandseDigitaleDienst/regelrecht) | `a1a11d949b` |
+| [neopunisher/texas-law-lean](https://github.com/neopunisher/texas-law-lean) | `e4f2769508` |
 | [nlaanait/us-tax-lean](https://github.com/nlaanait/us-tax-lean) | `7121456f1f` |
 | [ok-co/pllex](https://github.com/ok-co/pllex) | `9f851b1fe3` |
 | [olebird/lean-norway-law](https://github.com/olebird/lean-norway-law) | `4697b2a98d` |
@@ -74,16 +94,25 @@ swissspidy/lean-ch-law and pCwOrM/lean-tr-law were read again on 12 December 202
 | [PolicyEngine/policyengine-us](https://github.com/PolicyEngine/policyengine-us) | `ac6d63fdda` |
 | [pragyaangaur/BNS-Lean-Check](https://github.com/pragyaangaur/BNS-Lean-Check) | `7e591ca3d1` |
 | [PSLmodels/Tax-Calculator](https://github.com/PSLmodels/Tax-Calculator) | `2361a7c7f1` |
+| [renoirvieir4/lean-brazilian-civil-code](https://github.com/renoirvieir4/lean-brazilian-civil-code) | `ce16e739e4` |
+| [renoirvieir4/lean-brazilian-criminal-code](https://github.com/renoirvieir4/lean-brazilian-criminal-code) | `a49ad4b8e8` |
+| [renoirvieir4/lean-brazilian-federal-constitution](https://github.com/renoirvieir4/lean-brazilian-federal-constitution) | `9fd3076c36` |
+| [richardsondx/lean-alberta-law](https://github.com/richardsondx/lean-alberta-law) | `ee4c35b2bc` |
 | [richardsondx/lean-ontario-law](https://github.com/richardsondx/lean-ontario-law) | `a2ca1d571a` |
 | [s5gw2wc849-lang/cotisations-sociales-et-patronales](https://github.com/s5gw2wc849-lang/cotisations-sociales-et-patronales) | `8bdf027b61` |
 | [saientropy/lean-indian-law](https://github.com/saientropy/lean-indian-law) | `c1688a1361` |
 | [sayyadirfanali/dhaal](https://github.com/sayyadirfanali/dhaal) | `ba613691a9` |
 | [seungmiyoon/lean-law-ext](https://github.com/seungmiyoon/lean-law-ext) | `eaef9a9234` |
 | [swissspidy/lean-ch-law](https://github.com/swissspidy/lean-ch-law) | `1c8c561aea` |
+| [szilagyipal/lean-hungarian-law](https://github.com/szilagyipal/lean-hungarian-law) | `06e0ef7af5` |
 | [takanotaiga/jp-law-verification-](https://github.com/takanotaiga/jp-law-verification-) | `084624e27e` |
+| [team-mirai/jp-law-lean](https://github.com/team-mirai/jp-law-lean) | `6ccc5423d9` |
 | [TheAxiomFoundation/rulespec-us](https://github.com/TheAxiomFoundation/rulespec-us) | `5592de7ea1` |
 | [thoriqakbar0/hukum-id-lean](https://github.com/thoriqakbar0/hukum-id-lean) | `1d82d9c422` |
+| [tomzorz/lean-hu-law](https://github.com/tomzorz/lean-hu-law) | `b7faafca3b` |
 | [Trinkle23897/lean-us-ca-tax](https://github.com/Trinkle23897/lean-us-ca-tax) | `2deaa69c15` |
 | [ttsim-dev/gettsim](https://github.com/ttsim-dev/gettsim) | `ff930421b5` |
+| [UALNT/lean-danish-law](https://github.com/UALNT/lean-danish-law) | `cf078c0981` |
 | [Unjuno/japan-tax-law-lean](https://github.com/Unjuno/japan-tax-law-lean) | `73a6103bf1` |
+| [ValentinStrach/eu-law-lean](https://github.com/ValentinStrach/eu-law-lean) | `b8e539f92f` |
 | [YinkaiYu/lean-cn-law](https://github.com/YinkaiYu/lean-cn-law) | `4e63972b28` |
