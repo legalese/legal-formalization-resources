@@ -4,6 +4,7 @@ The commit of each repository that was read on 10 December 2026 to give its entr
 For an entry covering several repositories, this is the first of them.
 CoyStan/lean-mexican-law and mfurkanakinci/lean-turkish-law were read on 11 December 2026.
 cgarciae/lean-colombian-law and docceri/finnishlawlean were read on 12 December 2026.
+swissspidy/lean-ch-law was read again on 12 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -73,7 +74,7 @@ cgarciae/lean-colombian-law and docceri/finnishlawlean were read on 12 December 
 | [saientropy/lean-indian-law](https://github.com/saientropy/lean-indian-law) | `c1688a1361` |
 | [sayyadirfanali/dhaal](https://github.com/sayyadirfanali/dhaal) | `ba613691a9` |
 | [seungmiyoon/lean-law-ext](https://github.com/seungmiyoon/lean-law-ext) | `eaef9a9234` |
-| [swissspidy/lean-ch-law](https://github.com/swissspidy/lean-ch-law) | `1f5ff203e3` |
+| [swissspidy/lean-ch-law](https://github.com/swissspidy/lean-ch-law) | `1c8c561aea` |
 | [takanotaiga/jp-law-verification-](https://github.com/takanotaiga/jp-law-verification-) | `084624e27e` |
 | [TheAxiomFoundation/rulespec-us](https://github.com/TheAxiomFoundation/rulespec-us) | `5592de7ea1` |
 | [thoriqakbar0/hukum-id-lean](https://github.com/thoriqakbar0/hukum-id-lean) | `1d82d9c422` |
