@@ -81,7 +81,7 @@ Levels: **structure** (sections, numbering, cross-references), **decisions** (ru
 
 Found by search or sent in by their authors.
 On 10 December 2026 we read each of these that we could reach, by search and sample, to give it a Level.
-We read lean-mexican-law and lean-turkish-law the same way on 11 December 2026, lean-colombian-law, finnishlawlean, swiss-law-audit and swisslaw-lean on 12 December 2026, and lean-ch-law again on 12 December 2026.
+We read lean-mexican-law and lean-turkish-law the same way on 11 December 2026, lean-colombian-law, finnishlawlean, swiss-law-audit, swisslaw-lean and lean-tr-law on 12 December 2026, and lean-ch-law again on 12 December 2026.
 We built none of them and checked none of the faults any of them reports.
 The commit read for each is in [read-at.md](read-at.md).
 
@@ -139,6 +139,7 @@ The commit read for each is in [read-at.md](read-at.md).
 | [konflikt-lesarten](https://github.com/MaCeeeee/konflikt-lesarten) | Whether the AI Act's log-keeping duty (art 26(6)) clashes with the GDPR right to erasure (art 17(1)), as four yes-or-no questions of interpretation. It concludes they do not, if both texts' exception clauses are given effect | Decisions; a single small model, computing the outcome under each of 16 readings | MIT |
 | [RFLaw](https://github.com/MicaelZaretsky/rflaw) | Russian tax, child-benefit and housing-subsidy calculations, commencement dates and rule-conflict checks | Decisions; tax, benefit and subsidy calculations, with theorems about them | MIT |
 | [lean-turkish-law](https://github.com/mfurkanakinci/lean-turkish-law) ([site](https://derleme.mfurkan.dev/en/), [announcement](https://x.com/mfurkan_akinci/status/2131076074482057365)) | Turkish law: cross-references across 949 laws and decrees and 9,451 regulations and other instruments, and calculators for court deadlines, criminal sentences, severance pay, income tax, pensions and inheritance. Reports 904 mentions of repealed laws, and some impossible dates, such as one in month 16. It says 40 cases were checked by hand, and that in a sample of 15 raw scan flags only 4 were real faults. We have not checked them | Decisions, with theorems about them; also a cross-reference graph | MIT |
+| [lean-tr-law](https://github.com/pCwOrM/lean-tr-law) ([site](https://pcworm.github.io/lean-tr-law/), [announcement](https://x.com/pCwOrM/status/2131591728792576017)) | Hand-written models of selected Turkish provisions: the Constitution and data protection, criminal, labour, obligations, inheritance, commercial and tax rules, plus UN Human Rights Committee and European Convention on Human Rights material. Reports 416 theorems, 75 of them adapted from lean-us-law, and 25 deliberately false claims that the Lean kernel rejects. It also parses Official Gazette laws of 2022 to 2026 and lists 17 possibly dangling references among 82 checked and 13 possible clashes with Constitutional Court annulments, which it calls candidates that need legal review. We have not checked them | Decisions, with theorems about them; also a cross-reference graph of the modelled provisions | Apache-2.0 for the open core; its enterprise runtime is under BSL 1.1 |
 
 ### Lean: Asia
 

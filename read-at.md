@@ -3,7 +3,7 @@
 The commit of each repository that was read on 10 December 2026 to give its entry a Level.
 For an entry covering several repositories, this is the first of them.
 CoyStan/lean-mexican-law and mfurkanakinci/lean-turkish-law were read on 11 December 2026.
-cgarciae/lean-colombian-law, docceri/finnishlawlean, mancap314/swiss-law-audit and jyrkialakuijala/swisslaw-lean were read on 12 December 2026.
+cgarciae/lean-colombian-law, docceri/finnishlawlean, mancap314/swiss-law-audit, jyrkialakuijala/swisslaw-lean and pCwOrM/lean-tr-law were read on 12 December 2026.
 swissspidy/lean-ch-law was read again on 12 December 2026.
 
 | Repository | Commit |
@@ -67,6 +67,7 @@ swissspidy/lean-ch-law was read again on 12 December 2026.
 | [olebird/lean-norway-law](https://github.com/olebird/lean-norway-law) | `4697b2a98d` |
 | [openfisca/openfisca-france](https://github.com/openfisca/openfisca-france) | `f86d4d0a9f` |
 | [PabloPC05/lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola) | `6ca928b977` |
+| [pCwOrM/lean-tr-law](https://github.com/pCwOrM/lean-tr-law) | `a19730d9ed` |
 | [peyton-thalman/retirement-tax-proofs](https://github.com/peyton-thalman/retirement-tax-proofs) | `246e0f3f88` |
 | [PolicyEngine/policyengine-us](https://github.com/PolicyEngine/policyengine-us) | `ac6d63fdda` |
 | [pragyaangaur/BNS-Lean-Check](https://github.com/pragyaangaur/BNS-Lean-Check) | `7e591ca3d1` |
