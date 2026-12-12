@@ -3,8 +3,8 @@
 The commit of each repository that was read on 10 December 2026 to give its entry a Level.
 For an entry covering several repositories, this is the first of them.
 CoyStan/lean-mexican-law and mfurkanakinci/lean-turkish-law were read on 11 December 2026.
-cgarciae/lean-colombian-law, docceri/finnishlawlean, mancap314/swiss-law-audit, jyrkialakuijala/swisslaw-lean and pCwOrM/lean-tr-law were read on 12 December 2026.
-swissspidy/lean-ch-law was read again on 12 December 2026.
+cgarciae/lean-colombian-law, docceri/finnishlawlean, mancap314/swiss-law-audit, jyrkialakuijala/swisslaw-lean, pCwOrM/lean-tr-law, mfurkanakinci/lean-echr and microchipgnu/portugalean were read on 12 December 2026.
+swissspidy/lean-ch-law and pCwOrM/lean-tr-law were read again on 12 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -56,9 +56,11 @@ swissspidy/lean-ch-law was read again on 12 December 2026.
 | [marekkowalczyk/polish-law-lean](https://github.com/marekkowalczyk/polish-law-lean) | `d23d5ddbbd` |
 | [meetr1912/lean-halifax-law](https://github.com/meetr1912/lean-halifax-law) | `75a2e258d0` |
 | [mehdievaltimes/legalean](https://github.com/mehdievaltimes/legalean) | `1d82346fc4` |
+| [mfurkanakinci/lean-echr](https://github.com/mfurkanakinci/lean-echr) | `80435e6979` |
 | [mfurkanakinci/lean-turkish-law](https://github.com/mfurkanakinci/lean-turkish-law) | `5fe79235c0` |
 | [MicaelZaretsky/rflaw](https://github.com/MicaelZaretsky/rflaw) | `43b8666440` |
 | [michalasobczak/nomystria-polskie-prawo-lean](https://github.com/michalasobczak/nomystria-polskie-prawo-lean) | `71f15ee45a` |
+| [microchipgnu/portugalean](https://github.com/microchipgnu/portugalean) | `50f6e95d66` |
 | [MLanguage/mlang](https://github.com/MLanguage/mlang) | `66f6b37308` |
 | [muahahaha55/LexProof](https://github.com/muahahaha55/LexProof) | `51cf2d0b8e` |
 | [NederlandseDigitaleDienst/regelrecht](https://github.com/NederlandseDigitaleDienst/regelrecht) | `a1a11d949b` |
@@ -67,7 +69,7 @@ swissspidy/lean-ch-law was read again on 12 December 2026.
 | [olebird/lean-norway-law](https://github.com/olebird/lean-norway-law) | `4697b2a98d` |
 | [openfisca/openfisca-france](https://github.com/openfisca/openfisca-france) | `f86d4d0a9f` |
 | [PabloPC05/lean-ley-espanola](https://github.com/PabloPC05/lean-ley-espanola) | `6ca928b977` |
-| [pCwOrM/lean-tr-law](https://github.com/pCwOrM/lean-tr-law) | `a19730d9ed` |
+| [pCwOrM/lean-tr-law](https://github.com/pCwOrM/lean-tr-law) | `99a9d4b523` |
 | [peyton-thalman/retirement-tax-proofs](https://github.com/peyton-thalman/retirement-tax-proofs) | `246e0f3f88` |
 | [PolicyEngine/policyengine-us](https://github.com/PolicyEngine/policyengine-us) | `ac6d63fdda` |
 | [pragyaangaur/BNS-Lean-Check](https://github.com/pragyaangaur/BNS-Lean-Check) | `7e591ca3d1` |
