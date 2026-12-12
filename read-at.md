@@ -6,6 +6,7 @@ CoyStan/lean-mexican-law and mfurkanakinci/lean-turkish-law were read on 11 Dece
 cgarciae/lean-colombian-law, docceri/finnishlawlean, mancap314/swiss-law-audit, jyrkialakuijala/swisslaw-lean, pCwOrM/lean-tr-law, mfurkanakinci/lean-echr and microchipgnu/portugalean were read on 12 December 2026.
 swissspidy/lean-ch-law and pCwOrM/lean-tr-law were read again on 12 December 2026.
 The 132 repositories added from the list in lszoszk/lean-law-map were read on 12 and 13 December 2026.
+ashebson/kinin-lean was read on 13 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -25,6 +26,7 @@ The 132 repositories added from the list in lszoszk/lean-law-map were read on 12
 | [anosatsuk124/intensional-law](https://github.com/anosatsuk124/intensional-law) | `63215ae685` |
 | [aperswal/lean-treaty-law](https://github.com/aperswal/lean-treaty-law) | `7cecf55c7e` |
 | [arniber21/ustax](https://github.com/arniber21/ustax) | `5cf276d182` |
+| [ashebson/kinin-lean](https://github.com/ashebson/kinin-lean) | `0a57b7bd7c` |
 | [attila-aranyi/hungarian-law](https://github.com/attila-aranyi/hungarian-law) | `4254b4d25e` |
 | [augusto-rehfeldt/ar-law-proofs](https://github.com/augusto-rehfeldt/ar-law-proofs) | `e300eb0c4b` |
 | [bcmccarty/canon-law-lean](https://github.com/bcmccarty/canon-law-lean) | `e65e4ffba2` |
