@@ -208,6 +208,7 @@ The commit read for each is in [read-at.md](read-at.md).
 | [docassemble](https://docassemble.org/) | Guided interviews and document assembly |
 | [eFLINT](https://gitlab.com/eflint) | A language for executable norm specifications |
 | [L4](https://legalese.com/) ([code](https://github.com/legalese/l4-ide)) | A typed language for legal rules and contracts (Legalese) |
+| [lean-law-core](https://github.com/CarterCole/lean-law-core) | A Lean 4 library of definitions shared by structural encodings of law: provisions and parts, cross-references the kernel checks by position, rule kinds mapped across lean-us-law, lean-canadian-law and texas-law-lean, exact amounts and calendar dates. Core Lean, no Mathlib |
 | [Legalis-RS](https://github.com/cool-japan/legalis) | A Rust framework for parsing, analysing and simulating statutes |
 | [LegalLean](https://github.com/edu-ap/legal-lean) | A Lean framework that types the boundary of what can be formalised |
 | [Lex](https://github.com/francois-hublet/lex) | Turns legal requirements into enforceable security policies (ETH Zurich; no licence file) |
