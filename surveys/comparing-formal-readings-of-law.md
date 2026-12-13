@@ -1,7 +1,7 @@
 # Comparing formal readings of law: prior art, and where the open-source project Semantica fits
 
 Legalese engineering notes.
-Prepared with the help of AI research and writing agents; review by a person: pending; not peer reviewed.
+Prepared with the help of AI research and writing agents; read by Meng Weng Wong on 13 December 2026; not peer reviewed.
 
 13 December 2026
 
@@ -1428,7 +1428,7 @@ A link-checking pass then had agents open the first URL of each of the 302 refer
 A lookup of the 83 DOIs in the Crossref registry matched title, first author and year for 78; three differ only in giving an online-first year beside the issue year, which the reference lines now print as "issue year (online first year)"; and two are not Crossref DOIs.
 Where a check saw less than a line claimed, the line's status or basis was changed; a matched registry record confirms bibliographic fields only, nothing about content.
 Four independent claims reviews then checked every section against the research reports, the Semantica repository and the L4 repository: they raised 6 blocking, 30 major and 71 minor findings, each applied, adapted or declined as the editor's FIX-LOG.md records.
-No person has yet reviewed this draft.
-[human review: pending]
+Meng Weng Wong read this draft on 13 December 2026; it has not been peer reviewed.
+[human review: read by Meng Weng Wong, 13 December 2026]
 
 Anyone may open an issue in the repository legalese/legal-formalization-resources (https://github.com/legalese/legal-formalization-resources) to correct this document or to add to the catalog of §14.
