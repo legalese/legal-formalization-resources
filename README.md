@@ -315,6 +315,12 @@ The commit read for each is in [read-at.md](read-at.md).
 | [lean-ketubah](https://github.com/matanyall/lean-ketubah) ([announcement](https://x.com/matanyall/status/2131162450791936383)) | Jewish law (halakha): the marriage contract (ketubah) in the standard Ashkenazi form, with an optional module for engagement conditions (tanaim). Ten Lean files hold the contract terms and the Aramaic and English wording, with 24 theorems such as base-amount bounds, the lien reaching all property, and forfeiture never raising what the bride collects; some cite Mishnah or Talmud passages. It calls itself "a joke with proofs, not a psak" and tells readers to ask a rabbi. We saw no reviewer named | Decisions, with theorems about them; one contract type, not statute text | Apache-2.0 (the old texts are public domain; the licence covers the code and the English rendering) |
 | [kinin-lean](https://github.com/ashebson/kinin-lean) | Mishnah Kinnim, the tractate on bird offerings and on settling cases where the birds are mixed up: all sixteen units, in the 4 + 6 + 6 division of Moshe Koppel's commentary, as executable Lean definitions with 111 theorems and lemmas (counted), named by chapter and unit. The main result is a proof of the largest-minority and smallest-majority rule for Kinnim 3:2 over every way the owners' birds could be apportioned. It says it was built by human-directed AI agents (OpenAI Codex and ChatGPT), that its review is self-assessed, and that Moshe Koppel was sent the sources for interpretive review and no reply had been incorporated. It also carries a challenge file and a solution file for the Palomar registry of formalizations. We have not checked it | Decisions, with theorems about them; a tractate's rulings as executable models, with an optimality proof | MIT |
 
+### Lean: Platform rules and documentation
+
+| Project | What it covers | Terms |
+|---|---|---|
+| [lean-roblox-creator-docs](https://github.com/Vikmanou/lean-roblox-creator-docs) | Roblox Creator Hub documentation: its structure and API references, and the fee, payout, paid random item and age-rating rules it states | Code MIT; docs CC-BY-4.0 |
+
 ### Other languages and methods
 
 | Project | What it covers | Form | Level | Terms |
