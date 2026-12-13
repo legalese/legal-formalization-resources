@@ -376,6 +376,7 @@ The commit read for each is in [read-at.md](read-at.md).
 | [Publicodes](https://publi.codes/) | A rule language for public-interest calculations |
 | [RegelSpraak](https://publications.cohubicol.com/typology/regelspraak/) | Controlled natural language for executable tax rules (Dutch Tax Administration) |
 | [s(CASP)](https://github.com/SWI-Prolog/sCASP) | Goal-directed answer set programming, used for legal rules |
+| [Semantica](https://github.com/richardsondx/semantica) | Checks whether two formal readings of a provision agree on every case in a declared finite domain, and returns a case that separates them if not; read at `3287d72`, and described in our [survey of prior art](surveys/comparing-formal-readings-of-law.md) |
 | [Stipula](https://github.com/stipula-language/stipula) | A language for legal contracts |
 | [Symboleo](https://github.com/Smart-Contract-Modelling-uOttawa/Symboleo-IDE) | Contracts specified as obligations and powers, with a model checker |
 
