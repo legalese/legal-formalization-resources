@@ -7,6 +7,7 @@ cgarciae/lean-colombian-law, docceri/finnishlawlean, mancap314/swiss-law-audit, 
 swissspidy/lean-ch-law and pCwOrM/lean-tr-law were read again on 12 December 2026.
 The 132 repositories added from the list in lszoszk/lean-law-map were read on 12 and 13 December 2026.
 ashebson/kinin-lean was read on 13 December 2026.
+CoyStan/lean-mexican-law was read again on 13 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -45,7 +46,7 @@ ashebson/kinin-lean was read on 13 December 2026.
 | [chaitanyarahalkar/australia-lean](https://github.com/chaitanyarahalkar/australia-lean) | `82e5af1d5f` |
 | [CodeBBakGoSu/krlaw](https://github.com/CodeBBakGoSu/krlaw) | `e1b51c5620` |
 | [Coeternal-LLC/law-dsl](https://github.com/Coeternal-LLC/law-dsl) | `42f9188d2c` |
-| [CoyStan/lean-mexican-law](https://github.com/CoyStan/lean-mexican-law) | `fe19fe9702` |
+| [CoyStan/lean-mexican-law](https://github.com/CoyStan/lean-mexican-law) | `ad2be22e71` |
 | [crafter-research/leyes-pe](https://github.com/crafter-research/leyes-pe) | `6d60f72714` |
 | [craneq-io/engine](https://github.com/craneq-io/engine) | `b3588eb822` |
 | [ctf714/lean-china-law](https://github.com/ctf714/lean-china-law) | `8ce02708b1` |
