@@ -24,6 +24,7 @@ Legalese maintains this list and appears in it.
 - [Formalizations we have looked through](#formalizations-we-have-looked-through)
 - [Other formalizations](#other-formalizations)
 - [Formalizers](#formalizers)
+- [Agent skills and plugins](#agent-skills-and-plugins)
 - [Corpora of legislation, regulation and other legal text](#corpora-of-legislation-regulation-and-other-legal-text)
 - [Citation graphs](#citation-graphs)
 - [Responsible disclosure for legal bug hunts](#responsible-disclosure-for-legal-bug-hunts)
@@ -408,6 +409,17 @@ The commit read for each is in [read-at.md](read-at.md).
 | [LegalRuleML](https://github.com/oasis-tcs/legalruleml) | OASIS standard XML for legal rules |
 | [GoRules](https://gorules.io/) | A general business rules engine |
 | [Cedar](https://cedarpolicy.com/) | A language for authorisation policies |
+
+## Agent skills and plugins
+
+This repository also carries tools for working with these formalizations in Claude Code.
+
+The [`l4-computational-law` plugin](plugins/l4-computational-law/) teaches an agent to write and check L4.
+Install it with `/plugin marketplace add legalese/legal-formalization-resources`, then `/plugin install l4-computational-law@legalese`.
+
+The skill [`reviewing-legal-formalizations`](skills/reviewing-legal-formalizations/) reviews a formalization of law for errors of interpretation and logic, and re-cuts the passage in L4.
+It is a draft, and its README says what was and was not tested.
+It is not yet installable as a plugin: install the plugin above, then copy the folder into `~/.claude/skills/`, as its README explains.
 
 ## Corpora of legislation, regulation and other legal text
 
