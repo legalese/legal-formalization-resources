@@ -9,6 +9,7 @@ The 132 repositories added from the list in lszoszk/lean-law-map were read on 12
 ashebson/kinin-lean was read on 13 December 2026.
 CoyStan/lean-mexican-law was read again on 13 December 2026.
 IvanPayan/lean-spanish-law, QuiqueAlfa/lean-derecho-espanol, Aureliusf/leanformalization-constitution-78 and lexifina/awesome-formal-law were read on 14 December 2026.
+IgorBlink/kz-law-lean was read again on 14 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -86,7 +87,7 @@ IvanPayan/lean-spanish-law, QuiqueAlfa/lean-derecho-espanol, Aureliusf/leanforma
 | [hermesheekon-ctrl/FormalizeLaw-KR](https://github.com/hermesheekon-ctrl/FormalizeLaw-KR) | `b1fb139155` |
 | [hrf666666/china-tax-lean](https://github.com/hrf666666/china-tax-lean) | `13aba8995e` |
 | [igberroteran/lean-venezuelan-law](https://github.com/igberroteran/lean-venezuelan-law) | `db4178062a` |
-| [IgorBlink/kz-law-lean](https://github.com/IgorBlink/kz-law-lean) | `3dbce0b7d7` |
+| [IgorBlink/kz-law-lean](https://github.com/IgorBlink/kz-law-lean) | `56d30bb185` |
 | [IRS-Public/direct-file](https://github.com/IRS-Public/direct-file) | `e365f9f434` |
 | [IvanPayan/lean-spanish-law](https://github.com/IvanPayan/lean-spanish-law) | `a60746f817` |
 | [James-AdaptIntel/uk-proved-rules](https://github.com/James-AdaptIntel/uk-proved-rules) | `9e8516cbd9` |
