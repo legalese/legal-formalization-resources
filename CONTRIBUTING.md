@@ -50,7 +50,7 @@ lean-canadian-law's [corrections](https://github.com/richardsondx/lean-canadian-
 In short, open [Claude Code](https://claude.com/claude-code), which needs a paid Claude account, and install the L4 plugin:
 
 ```
-/plugin marketplace add legalese/l4-plugin
+/plugin marketplace add legalese/legal-formalization-resources
 /plugin install l4-computational-law@legalese
 ```
 
