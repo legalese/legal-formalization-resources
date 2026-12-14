@@ -11,6 +11,7 @@ CoyStan/lean-mexican-law was read again on 13 December 2026.
 IvanPayan/lean-spanish-law, QuiqueAlfa/lean-derecho-espanol, Aureliusf/leanformalization-constitution-78 and lexifina/awesome-formal-law were read on 14 December 2026.
 IgorBlink/kz-law-lean was read again on 14 December 2026.
 richardsondx/lean-canadian-law and richardsondx/semantica were read on 15 December 2026.
+dariodemh/IusGraph was read on 15 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -58,6 +59,7 @@ richardsondx/lean-canadian-law and richardsondx/semantica were read on 15 Decemb
 | [CyrusNuevoDia/lean-toronto-law](https://github.com/CyrusNuevoDia/lean-toronto-law) | `54a9348460` |
 | [DakotaTexas/code-du-travail-renvois](https://github.com/DakotaTexas/code-du-travail-renvois) | `918b267660` |
 | [dapreco/daprecokb](https://github.com/dapreco/daprecokb) | `171dbccb62` |
+| [dariodemh/IusGraph](https://github.com/dariodemh/IusGraph) | `cdb7dbdd59` |
 | [DarthDanAmesh/CoK2010inLean4](https://github.com/DarthDanAmesh/CoK2010inLean4) | `2ecabbafd0` |
 | [darwin/lean-cz-taxes](https://github.com/darwin/lean-cz-taxes) | `d3e4741b47` |
 | [degrootruben/lean-dutch-law](https://github.com/degrootruben/lean-dutch-law) | `dd815581d7` |
