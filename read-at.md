@@ -8,6 +8,7 @@ swissspidy/lean-ch-law and pCwOrM/lean-tr-law were read again on 12 December 202
 The 132 repositories added from the list in lszoszk/lean-law-map were read on 12 and 13 December 2026.
 ashebson/kinin-lean was read on 13 December 2026.
 CoyStan/lean-mexican-law was read again on 13 December 2026.
+IvanPayan/lean-spanish-law, QuiqueAlfa/lean-derecho-espanol, Aureliusf/leanformalization-constitution-78 and lexifina/awesome-formal-law were read on 14 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -30,6 +31,7 @@ CoyStan/lean-mexican-law was read again on 13 December 2026.
 | [ashebson/kinin-lean](https://github.com/ashebson/kinin-lean) | `0a57b7bd7c` |
 | [attila-aranyi/hungarian-law](https://github.com/attila-aranyi/hungarian-law) | `4254b4d25e` |
 | [augusto-rehfeldt/ar-law-proofs](https://github.com/augusto-rehfeldt/ar-law-proofs) | `e300eb0c4b` |
+| [Aureliusf/leanformalization-constitution-78](https://github.com/Aureliusf/leanformalization-constitution-78) | `d0158c9fd0` |
 | [bcmccarty/canon-law-lean](https://github.com/bcmccarty/canon-law-lean) | `e65e4ffba2` |
 | [benfavre/impots-lean](https://github.com/benfavre/impots-lean) | `e3d9a05430` |
 | [betagouv/mon-entreprise](https://github.com/betagouv/mon-entreprise) | `6b897d5177` |
@@ -86,6 +88,7 @@ CoyStan/lean-mexican-law was read again on 13 December 2026.
 | [igberroteran/lean-venezuelan-law](https://github.com/igberroteran/lean-venezuelan-law) | `db4178062a` |
 | [IgorBlink/kz-law-lean](https://github.com/IgorBlink/kz-law-lean) | `3dbce0b7d7` |
 | [IRS-Public/direct-file](https://github.com/IRS-Public/direct-file) | `e365f9f434` |
+| [IvanPayan/lean-spanish-law](https://github.com/IvanPayan/lean-spanish-law) | `a60746f817` |
 | [James-AdaptIntel/uk-proved-rules](https://github.com/James-AdaptIntel/uk-proved-rules) | `9e8516cbd9` |
 | [jaxson/lean-on-law](https://github.com/jaxson/lean-on-law) | `3d1ff31ada` |
 | [jessems/lean-swiss-law](https://github.com/jessems/lean-swiss-law) | `396d780631` |
@@ -108,6 +111,7 @@ CoyStan/lean-mexican-law was read again on 13 December 2026.
 | [lean-cn-law/lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) | `268e8ef244` |
 | [lefttocodify/open-world-audits](https://github.com/lefttocodify/open-world-audits) | `5d224e474f` |
 | [legalcode-md/lean-icelandic-law](https://github.com/legalcode-md/lean-icelandic-law) | `0f90447cfb` |
+| [lexifina/awesome-formal-law](https://github.com/lexifina/awesome-formal-law) | `0510c3d7dd` |
 | [lexifina/lean-brazil-law](https://github.com/lexifina/lean-brazil-law) | `958ea9210a` |
 | [lexifina/lean-romania-law](https://github.com/lexifina/lean-romania-law) | `70dd4698d0` |
 | [lexifina/tax-calculator-benchmarks](https://github.com/lexifina/tax-calculator-benchmarks) | `775bb40217` |
@@ -167,6 +171,7 @@ CoyStan/lean-mexican-law was read again on 13 December 2026.
 | [PrinceOfWales-1/welsh-law-lean](https://github.com/PrinceOfWales-1/welsh-law-lean) | `37dbf1cb9e` |
 | [PSLmodels/Tax-Calculator](https://github.com/PSLmodels/Tax-Calculator) | `2361a7c7f1` |
 | [pzauner/eu-law-lean](https://github.com/pzauner/eu-law-lean) | `765994f282` |
+| [QuiqueAlfa/lean-derecho-espanol](https://github.com/QuiqueAlfa/lean-derecho-espanol) | `be521e6639` |
 | [rafaym1/pakistan-constitution](https://github.com/rafaym1/pakistan-constitution) | `9a4f639359` |
 | [ragbase/lean-code-du-travail](https://github.com/ragbase/lean-code-du-travail) | `6888332f3e` |
 | [reaganm99/China-Local-Law-in-Lean](https://github.com/reaganm99/China-Local-Law-in-Lean) | `a950a8e3f0` |
