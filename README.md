@@ -50,7 +50,7 @@ Levels: **structure** (sections, numbering, cross-references), **decisions** (ru
 
 | Repository | What it covers | Form | Level | Terms |
 |---|---|---|---|---|
-| [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) ([site](https://law.nshipyard.com), [announcement](https://x.com/RichardsonDx/status/2130785268227858897), [previews of uses, such as a bill linter](https://x.com/RichardsonDx/status/2131181959510425915)) | Federal Acts and regulations in English and French, and the Constitution Acts | Lean | Structure; a 63-rule pilot held as labelled text; benefit formulas that compute amounts, with worked cases proved, for example the Canada Workers Benefit | Code MIT |
+| [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) ([site](https://law.nshipyard.com), [research library](https://law.nshipyard.com/research-library), [announcement](https://x.com/RichardsonDx/status/2130785268227858897), [previews of uses, such as a bill linter](https://x.com/RichardsonDx/status/2131181959510425915), [post on testing a change with Semantica](https://x.com/RichardsonDx/status/2132527534961213884)) | Federal Acts and regulations in English and French (11,748 instruments, 269,084 sections, 186,888 cross-references checked), and the Constitution Acts. Reports 132 proved dangling references, 101 of them internal, and says most of its 28,180 unresolved external references are untagged, Gazette or constitutional references and not faults. Its results also hold about 6,300 typed rules (our count of the rule files). Contributors' own AI agents encode rule blocks through a claim desk, and the repository says it has no human sign-off: verification is done by models working as "lawyer agents". Its block list marks 76 of 92 blocks done and holds 209 verification records across 75 blocks, while the README's Limits section still describes a 63-rule pilot and its roadmap line says 36 of 53 blocks done. The research library lets a reader change a value in a rule and uses Semantica to look for a case where the two readings disagree; it says these models are research interpretations. We have not checked them | Lean | Structure; rules held as labelled records (kind, actor, conditions as text, override edges, amounts), and benefit formulas that compute amounts, with worked cases proved, for example the Canada Workers Benefit | Code MIT; the law is reproduced under the Reproduction of Federal Law Order, per the README |
 
 ### Quebec
 
@@ -87,6 +87,7 @@ We read kinin-lean on 13 December 2026.
 We read lean-mexican-law again on 13 December 2026.
 We read lean-spanish-law, lean-derecho-espanol, leanformalization-constitution-78 and awesome-formal-law on 14 December 2026.
 We read kz-law-lean again on 14 December 2026.
+We read lean-canadian-law and Semantica on 15 December 2026.
 We built none of them and checked none of the faults any of them reports.
 The commit read for each is in [read-at.md](read-at.md).
 
@@ -381,7 +382,7 @@ The commit read for each is in [read-at.md](read-at.md).
 | [Publicodes](https://publi.codes/) | A rule language for public-interest calculations |
 | [RegelSpraak](https://publications.cohubicol.com/typology/regelspraak/) | Controlled natural language for executable tax rules (Dutch Tax Administration) |
 | [s(CASP)](https://github.com/SWI-Prolog/sCASP) | Goal-directed answer set programming, used for legal rules |
-| [Semantica](https://github.com/richardsondx/semantica) | Checks whether two formal readings of a provision agree on every case in a declared finite domain, and returns a case that separates them if not; read at `3287d72`, and described in our [survey of prior art](surveys/comparing-formal-readings-of-law.md) |
+| [Semantica](https://github.com/richardsondx/semantica) | Checks whether two formal readings of a provision agree on every case in a declared finite domain, and returns a case that separates them if not. Its README now also describes bindings to declarations in a Lean project, with three proof routes; it says a certificate covers only the exact Lean statement and replays only with the original project, that its grounding rules are trusted premises, that a successful comparison does not show a reading is the intended meaning, and that no language model is used in verification. Reports 900 correct decisive answers on 1,000 synthetic problems, with no false verifications, and 418 scenarios across four provisions matched against answers derived from federal guidance; says its audits included two passes by a language model (first FAIL, then PASS WITH FINDINGS). lean-canadian-law's research library uses it for a "Test a change" screen. Read again at `9cc9fce`; our [survey of prior art](surveys/comparing-formal-readings-of-law.md) describes it at `3287d72` |
 | [Stipula](https://github.com/stipula-language/stipula) | A language for legal contracts |
 | [Symboleo](https://github.com/Smart-Contract-Modelling-uOttawa/Symboleo-IDE) | Contracts specified as obligations and powers, with a model checker |
 

@@ -10,6 +10,7 @@ ashebson/kinin-lean was read on 13 December 2026.
 CoyStan/lean-mexican-law was read again on 13 December 2026.
 IvanPayan/lean-spanish-law, QuiqueAlfa/lean-derecho-espanol, Aureliusf/leanformalization-constitution-78 and lexifina/awesome-formal-law were read on 14 December 2026.
 IgorBlink/kz-law-lean was read again on 14 December 2026.
+richardsondx/lean-canadian-law and richardsondx/semantica were read on 15 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -182,9 +183,11 @@ IgorBlink/kz-law-lean was read again on 14 December 2026.
 | [reowszer/hong-kong-law-lean](https://github.com/reowszer/hong-kong-law-lean) | `62f66cd355` |
 | [richardsondx/lean-alberta-law](https://github.com/richardsondx/lean-alberta-law) | `ee4c35b2bc` |
 | [richardsondx/lean-british-columbia-law](https://github.com/richardsondx/lean-british-columbia-law) | `5bbab5dc55` |
+| [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) | `e92efe5962` |
 | [richardsondx/lean-manitoba-law](https://github.com/richardsondx/lean-manitoba-law) | `e8d44477e4` |
 | [richardsondx/lean-ontario-law](https://github.com/richardsondx/lean-ontario-law) | `a2ca1d571a` |
 | [richardsondx/lean-saskatchewan-law](https://github.com/richardsondx/lean-saskatchewan-law) | `4178ca6ad0` |
+| [richardsondx/semantica](https://github.com/richardsondx/semantica) | `9cc9fce778` |
 | [rnlwpql0928-ui/kr-law-atlas](https://github.com/rnlwpql0928-ui/kr-law-atlas) | `4492875751` |
 | [RYucel/lean-kktc-law](https://github.com/RYucel/lean-kktc-law) | `3fa2b14867` |
 | [s5gw2wc849-lang/cotisations-sociales-et-patronales](https://github.com/s5gw2wc849-lang/cotisations-sociales-et-patronales) | `8bdf027b61` |
