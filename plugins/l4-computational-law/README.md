@@ -23,7 +23,7 @@ copied out of [legalese/l4-ide](https://github.com/legalese/l4-ide) by
 `etc/build-plugin-bundle.mjs`; edits made here are lost on the next build.
 Change a skill in l4-ide under `skills/` and rebuild.
 
-Generated from l4-ide `76c56eec06ae`.
+Generated from l4-ide `12fdf1b1b08e`.
 
 ## What is here, and why
 
