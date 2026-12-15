@@ -10,7 +10,7 @@ Each entry has four parts.
 **L4** says what the language does to make the fault visible or impossible, and links the phrasebook entry that has the runnable shape.
 Where a worked example in `assets/examples/` shows the fault, it is named.
 
-Entry numbers such as 5.2 are entries of the phrasebook, [source-patterns.md](../../../plugins/l4-computational-law/skills/writing-l4-rules/references/source-patterns.md) in `writing-l4-rules`.
+Entry numbers such as 5.2 are entries of the phrasebook, [source-patterns.md](../../../../l4-computational-law/skills/writing-l4-rules/references/source-patterns.md) in `writing-l4-rules`.
 
 ## Contents
 
@@ -204,7 +204,7 @@ Ask of a labelled corpus how often the quoted words alone carry the force the la
 ### M2. Tests that restate the encoding
 
 **Tell.** Expected values computed by the same reading that wrote the rule; assertions written after the code from what the code returns.
-**L4.** Tests are taken from the source (worked examples, tables), then an independent pass writes more; each fork gets a discriminating example whose answer differs under each reading ([encoding-a-subject](../../../plugins/l4-computational-law/skills/encoding-a-subject/SKILL.md), `references/second-pass.md`).
+**L4.** Tests are taken from the source (worked examples, tables), then an independent pass writes more; each fork gets a discriminating example whose answer differs under each reading ([encoding-a-subject](../../../../l4-computational-law/skills/encoding-a-subject/SKILL.md), `references/second-pass.md`).
 
 ### M3. A proof of the wrong property
 
@@ -225,4 +225,4 @@ A duty or permission stored as a sentence of text with a label is structure.
 ### M6. A reviewer from the same family
 
 **Tell.** The model that drafted the rules, or one of its family, is also the one that judged them.
-**L4.** Say which model family drafted and which judged, treat agreement within a family as weak evidence, and give the second reader the source and the draft and not the drafter's notes ([encoding-a-subject](../../../plugins/l4-computational-law/skills/encoding-a-subject/SKILL.md), `references/second-pass.md`).
+**L4.** Say which model family drafted and which judged, treat agreement within a family as weak evidence, and give the second reader the source and the draft and not the drafter's notes ([encoding-a-subject](../../../../l4-computational-law/skills/encoding-a-subject/SKILL.md), `references/second-pass.md`).

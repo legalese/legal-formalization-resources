@@ -19,15 +19,20 @@ Given a formalization (L4, Lean, Prolog, Catala, DMN, OpenFisca, Python, or a co
 
 ## Using it
 
-Install the [`l4-computational-law` plugin](../../plugins/l4-computational-law/) from this repository (see the [root README](../../README.md#agent-skills-and-plugins)), which provides the two skills this one builds on, [`writing-l4-rules`](../../plugins/l4-computational-law/skills/writing-l4-rules/SKILL.md) and [`encoding-a-subject`](../../plugins/l4-computational-law/skills/encoding-a-subject/SKILL.md).
-Then copy this folder into `~/.claude/skills/` so that Claude Code can load it.
+Install it as a plugin from this repository's marketplace, together with the plugin it builds on:
+
+```
+/plugin marketplace add legalese/legal-formalization-resources
+/plugin install l4-computational-law@legalese
+/plugin install reviewing-legal-formalizations@legalese
+```
+
+The [`l4-computational-law` plugin](../../../l4-computational-law/) provides the two skills this one builds on, [`writing-l4-rules`](../../../l4-computational-law/skills/writing-l4-rules/SKILL.md) and [`encoding-a-subject`](../../../l4-computational-law/skills/encoding-a-subject/SKILL.md) (see the [root README](../../../../README.md#agent-skills-and-plugins)).
 The agent loads those two skills by name.
-The links inside this folder's files point into this repository's copy of the plugin, so they resolve when you read the files in a clone of the repository, and not after the folder is copied on its own.
+The links inside this folder's files point into this repository's copy of that plugin, so they resolve when you read the files in a clone of the repository, and not in an installed copy.
 
 The checker, [`assets/passes_lsp.py`](assets/passes_lsp.py), needs an `l4` binary on the path.
 To check against a `main` build as well, give the path in `$L4_MAIN` or cache one under `${XDG_CACHE_HOME:-~/.cache}/l4-main/<number>/l4`; the checker never downloads one, and says so when it finds none.
-
-The skill is not yet installable as a plugin.
 
 ## What was tested
 

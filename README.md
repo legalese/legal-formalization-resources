@@ -417,9 +417,9 @@ This repository also carries tools for working with these formalizations in Clau
 The [`l4-computational-law` plugin](plugins/l4-computational-law/) teaches an agent to write and check L4.
 Install it with `/plugin marketplace add legalese/legal-formalization-resources`, then `/plugin install l4-computational-law@legalese`.
 
-The skill [`reviewing-legal-formalizations`](skills/reviewing-legal-formalizations/) reviews a formalization of law for errors of interpretation and logic, and re-cuts the passage in L4.
-It is a draft, and its README says what was and was not tested.
-It is not yet installable as a plugin: install the plugin above, then copy the folder into `~/.claude/skills/`, as its README explains.
+The [`reviewing-legal-formalizations` plugin](plugins/reviewing-legal-formalizations/) reviews a formalization of law for errors of interpretation and logic, and re-cuts the passage in L4.
+It builds on the plugin above: install both, with `/plugin install reviewing-legal-formalizations@legalese` after the first.
+It is a draft, and its [README](plugins/reviewing-legal-formalizations/skills/reviewing-legal-formalizations/README.md) says what was and was not tested.
 
 ## Corpora of legislation, regulation and other legal text
 

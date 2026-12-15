@@ -6,14 +6,14 @@ It is not a translation of the author's code: start from the source, because the
 ## The steps
 
 1. **Segment the source into sentences that do a job.** For each, say in a phrase what the words do: impose a duty, state a condition, give a power, fix a state, deem a fact, count a period, define a term, save a right.
-   The phrasebook ([source-patterns.md](../../../plugins/l4-computational-law/skills/writing-l4-rules/references/source-patterns.md)) is keyed on this question, and most encoding mistakes are in the answer and not in the syntax.
+   The phrasebook ([source-patterns.md](../../../../l4-computational-law/skills/writing-l4-rules/references/source-patterns.md)) is keyed on this question, and most encoding mistakes are in the answer and not in the syntax.
 2. **Read the formalization back into English without the source beside you.**
    Say what it asserts about a concrete case.
    Then set that beside the source, sentence by sentence: where they differ is where the review starts.
 3. **Name each difference with a class** from [fault-classes.md](fault-classes.md), and quote the words that show it from both sides.
    If the source has two readings and the formalization took one without saying so, that is not a fault in itself: it is an unrecorded fork, so record it.
 4. **Choose the L4 shape** from the job, not from the word: a state or a test is a `GIVETH A BOOLEAN` (or a function to an enum); a duty is a `DEONTIC` with a `PARTY`, an act and what follows; a period is a function of dates; an unknown is a `MAYBE`; something the encoding will not answer is a `REFUSE`.
-   Entry points: [source-patterns.md](../../../plugins/l4-computational-law/skills/writing-l4-rules/references/source-patterns.md) by what the source says, [drafting-patterns.md](../../../plugins/l4-computational-law/skills/writing-l4-rules/references/drafting-patterns.md) by the shape you want.
+   Entry points: [source-patterns.md](../../../../l4-computational-law/skills/writing-l4-rules/references/source-patterns.md) by what the source says, [drafting-patterns.md](../../../../l4-computational-law/skills/writing-l4-rules/references/drafting-patterns.md) by the shape you want.
 5. **Write nouns first.** Declare what the words describe (the conduct, the effect, the notice) as records and enums, put each quality on the thing the words attach it to, and keep the source's words in the names and in comments with `@ref`.
 6. **Write the discriminating example for each fork and each fault.** It is a concrete case whose answer differs between the original and the re-cut, or between the two readings, kept as `#ASSERT`s.
    A re-cut with no such case has not shown that it differs from what it replaces.

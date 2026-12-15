@@ -1,0 +1,19 @@
+{
+  "name": "reviewing-legal-formalizations",
+  "description": "Review a formalization of law or a contract for errors of interpretation and logic, and re-cut the passage in L4. Draft v0; builds on the l4-computational-law plugin.",
+  "author": {
+    "name": "Legalese",
+    "email": "hello@legalese.com",
+    "url": "https://github.com/legalese"
+  },
+  "homepage": "https://github.com/legalese/legal-formalization-resources/tree/main/plugins/reviewing-legal-formalizations",
+  "repository": "https://github.com/legalese/legal-formalization-resources",
+  "keywords": [
+    "legal",
+    "law",
+    "computational-law",
+    "rules-as-code",
+    "formalization",
+    "review"
+  ]
+}

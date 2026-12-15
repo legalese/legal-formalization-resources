@@ -10,9 +10,9 @@ This skill is the reviewer's side of that: how to see those faults in someone el
 
 It sits on top of two other skills and does not repeat them.
 
-- [`writing-l4-rules`](../../plugins/l4-computational-law/skills/writing-l4-rules/SKILL.md) teaches the language, and its [phrasebook](../../plugins/l4-computational-law/skills/writing-l4-rules/references/source-patterns.md) is keyed on what the source text says.
+- [`writing-l4-rules`](../../../l4-computational-law/skills/writing-l4-rules/SKILL.md) teaches the language, and its [phrasebook](../../../l4-computational-law/skills/writing-l4-rules/references/source-patterns.md) is keyed on what the source text says.
   Read it when you need a shape.
-- [`encoding-a-subject`](../../plugins/l4-computational-law/skills/encoding-a-subject/SKILL.md) is the workflow for encoding a whole body of law and filing it in commons.
+- [`encoding-a-subject`](../../../l4-computational-law/skills/encoding-a-subject/SKILL.md) is the workflow for encoding a whole body of law and filing it in commons.
   This skill reviews a smaller unit: a passage, a rule, a labelled corpus, a project's claim.
 
 A defect in the law itself is a different job.
@@ -61,7 +61,7 @@ python3 -I assets/passes_lsp.py --run --main FILE.l4
 - `--main` also checks the file with a build of the `main` track, fails the file if either build fails it, and says `READS DIFFERENTLY ON MAIN` if one build passes it and the other does not. It uses the newest cached build; set `L4_MAIN` to test an older one, and say which build you used. It needs a main build in `$L4_MAIN` or cached under `${XDG_CACHE_HOME:-~/.cache}/l4-main/<number>/l4` (the `encoding-a-subject` skill's `fetch-main-l4.sh` puts one there). With none, it says the target is unchecked and exits 2; never report a file as passing on `main` without it.
 - `python3 -I assets/passes_lsp.py --selftest` shows that it fails on a type error, on a warning, and on a failed assertion.
 
-The target dialect is `main` unless the brief says `unstable` ([writing-l4-rules, step 0](../../plugins/l4-computational-law/skills/writing-l4-rules/SKILL.md)); say which you checked.
+The target dialect is `main` unless the brief says `unstable` ([writing-l4-rules, step 0](../../../l4-computational-law/skills/writing-l4-rules/SKILL.md)); say which you checked.
 If no `l4` is installed, say so and do not claim that the re-cut passes.
 Run a module to completion with `check.sh` of the `encoding-a-subject` skill before calling a whole encoding done: this checker is for a passage.
 
