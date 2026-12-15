@@ -409,6 +409,7 @@ The commit read for each is in [read-at.md](read-at.md).
 | [LegalRuleML](https://github.com/oasis-tcs/legalruleml) | OASIS standard XML for legal rules |
 | [GoRules](https://gorules.io/) | A general business rules engine |
 | [Cedar](https://cedarpolicy.com/) | A language for authorisation policies |
+| [VLRS](https://github.com/checkablelaw/vlrs) | A draft standard for reference findings in law: each row says when the citing text took its words and when the cited provision ended, so the finding can be checked against the law on a date. With schemas, test vectors and runs on the fault lists of Dutch, Canadian, Swiss and Italian law |
 
 ## Agent skills and plugins
 
