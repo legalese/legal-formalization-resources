@@ -12,6 +12,7 @@ IvanPayan/lean-spanish-law, QuiqueAlfa/lean-derecho-espanol, Aureliusf/leanforma
 IgorBlink/kz-law-lean was read again on 14 December 2026.
 richardsondx/lean-canadian-law and richardsondx/semantica were read on 15 December 2026.
 dariodemh/IusGraph was read on 15 December 2026.
+luistodobom/pt_lean was read on 18 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -125,6 +126,7 @@ dariodemh/IusGraph was read on 15 December 2026.
 | [ls-lorenzo97/lean-italian-law](https://github.com/ls-lorenzo97/lean-italian-law) | `11e9c269d5` |
 | [lszoszk/iccpr-lean](https://github.com/lszoszk/iccpr-lean) | `0ccdbe7568` |
 | [lucasputer/derecho-argentino-en-lean](https://github.com/lucasputer/derecho-argentino-en-lean) | `9e87a5dffa` |
+| [luistodobom/pt_lean](https://github.com/luistodobom/pt_lean) | `2c6f1ab09f` |
 | [lulgabc/codes-fr](https://github.com/lulgabc/codes-fr) | `c213f965dc` |
 | [lxsmnsyc/ph-law-lean](https://github.com/lxsmnsyc/ph-law-lean) | `001ac25843` |
 | [MaCeeeee/konflikt-lesarten](https://github.com/MaCeeeee/konflikt-lesarten) | `2955b8d7cf` |
