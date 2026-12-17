@@ -67,7 +67,8 @@ claude plugin marketplace update legalese
 claude plugin update l4-computational-law@legalese
 ```
 
-If the first of the two fails, stop and tell the user: the second can then report that the plugin is already at the latest version when it is not.
+If `claude plugin list` shows the plugin under more than one scope, run the second line once for each, adding `--scope <scope>`.
+If a `marketplace update` fails, here or in the three install lines below, stop and tell the user: the step after it can then take the old copy and report success.
 If it is listed as disabled, ask the user before you turn it on with `claude plugin enable l4-computational-law@legalese`.
 If the update line says it updated, read the skill by its path (below), and do not load it by name, until the user types `/reload-plugins` or starts a new session, because the loaded skill is still the old one.
 `claude plugin list` alone decides whether to install: an uninstall leaves a cached copy of the plugin on disk, so a folder found on disk does not show that it is installed.
@@ -100,7 +101,7 @@ ls -d "${CLAUDE_CONFIG_DIR:-$HOME/.claude}"/plugins/cache/legalese/l4-computatio
 ```
 
 Use the folder whose name is the `Version:` that `claude plugin list` prints for `l4-computational-law@legalese`.
-Any other folder there was left by an uninstall or an update, and its installer can put an older `l4` back.
+Do not use any other folder there: its installer can put an older `l4` back.
 
 A `cd`, an `export` or a variable set in one shell command may not carry over to the next.
 So write every path from the folder you started in, or as an absolute path, and do not rely on either.
