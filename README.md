@@ -416,6 +416,7 @@ This repository also carries tools for working with these formalizations in Clau
 
 The [`l4-computational-law` plugin](plugins/l4-computational-law/) teaches an agent to write and check L4.
 Install it with `/plugin marketplace add legalese/legal-formalization-resources`, then `/plugin install l4-computational-law@legalese`.
+If you have formalized some law in Lean, [Try L4 on your Lean formalization of law](start/from-lean.md) takes your agent through writing one provision in L4 and comparing the two.
 
 The [`reviewing-legal-formalizations` plugin](plugins/reviewing-legal-formalizations/) reviews a formalization of law for errors of interpretation and logic, and re-cuts the passage in L4.
 It builds on the plugin above: install both, with `/plugin install reviewing-legal-formalizations@legalese` after the first.
