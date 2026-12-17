@@ -114,6 +114,7 @@ You will not get the layout right from memory: L4 is layout-sensitive, and its e
 bash "<plugin>/scripts/install-l4.sh"
 ```
 
+Run it even if `l4` is already installed: updating the plugin leaves the installed `l4` as it was, and this script is what moves it to the release the plugin names.
 It prints `Downloading …`, `Verifying …`, then `Installed:` and takes about 10 seconds; on a second run it prints `Already installed: …` first and finishes at once.
 To install somewhere other than `~/.local`, run `L4_PREFIX=/some/folder bash "<plugin>/scripts/install-l4.sh"`.
 It does **not** put `l4` on the `PATH`.
