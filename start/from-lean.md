@@ -67,6 +67,7 @@ claude plugin marketplace update legalese
 claude plugin update l4-computational-law@legalese
 ```
 
+If the first of the two fails, stop and tell the user: the second can then report that the plugin is already at the latest version when it is not.
 If it is listed as disabled, ask the user before you turn it on with `claude plugin enable l4-computational-law@legalese`.
 If the update line says it updated, read the skill by its path (below), and do not load it by name, until the user types `/reload-plugins` or starts a new session, because the loaded skill is still the old one.
 `claude plugin list` alone decides whether to install: an uninstall leaves a cached copy of the plugin on disk, so a folder found on disk does not show that it is installed.
@@ -98,7 +99,8 @@ Find the plugin folder:
 ls -d "${CLAUDE_CONFIG_DIR:-$HOME/.claude}"/plugins/cache/legalese/l4-computational-law/*/
 ```
 
-Ignore a folder that holds a file named `.orphaned_at`: an uninstall or an update left it.
+Use the folder whose name is the `Version:` that `claude plugin list` prints for `l4-computational-law@legalese`.
+Any other folder there was left by an uninstall or an update, and its installer can put an older `l4` back.
 
 A `cd`, an `export` or a variable set in one shell command may not carry over to the next.
 So write every path from the folder you started in, or as an absolute path, and do not rely on either.
@@ -141,6 +143,7 @@ l4 run l4-from-lean/smoke.l4
 ```
 
 Expected: `l4 --version` prints `unstable-<date>-<sha> (unstable, <sha>, <date>)` after a pause of a few seconds on the first run; `l4 check` prints `Check succeeded.`; `l4 run` exits 0 and prints `assertion satisfied` for each `#ASSERT` (twice per assertion, once as a diagnostic and once under `Result:`).
+The first word of the version should be the value of `TAG=` in `<plugin>/scripts/install-l4.sh`; if it is not, the shell is running some other `l4`.
 Do not set `JL4_LIBRARY_PATH`.
 Read the whole output, not the exit code alone: the skill says `l4 run` exits 0 on some refusals.
 `l4 run` (with or without a parse error) first prints a line starting `Info | updateFileDiagnostics published different from new diagnostics`; it is internal noise, and the diagnostics follow it.
