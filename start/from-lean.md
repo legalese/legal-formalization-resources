@@ -50,7 +50,7 @@ Run `uname -sm`.
 | you see | what to do |
 | --- | --- |
 | `Darwin arm64` (Apple silicon Mac) | run `sw_vers -productVersion`. The build declares macOS 26.0 as its minimum and has not been run on anything earlier. If theirs is 26 or later, go on; if it is earlier, tell the user that before step 3 and let them decide. |
-| `Linux x86_64` | run `ldd --version`. The Linux build the current plugin installs (checked on `unstable-20261217-0f6ad71`) needs glibc 2.34 or later, `libgmp.so.10` and `libz.so.1`; it has been checked by running `l4 --version` on Ubuntu 24.04, and not on an older system. If your glibc is older than 2.34, the installer will still say "Installed" and `l4` is then expected to fail to start with a loader message naming a `GLIBC_` version; that is read from the binary's symbol versions and has not been run on such a system. Stop and tell the user. |
+| `Linux x86_64` | run `ldd --version`. The Linux build the current plugin installs (checked on `unstable-20261217-0f6ad71` and `unstable-20261217-dc89348`) needs glibc 2.34 or later, `libgmp.so.10` and `libz.so.1`; it has been checked by running `l4 --version` on Ubuntu 24.04, and not on an older system. If your glibc is older than 2.34, the installer will still say "Installed" and `l4` is then expected to fail to start with a loader message naming a `GLIBC_` version; that is read from the binary's symbol versions and has not been run on such a system. Stop and tell the user. |
 | `Darwin x86_64` (Intel Mac), `Linux aarch64`, Windows | there is no installer path. Stop and tell the user. A Windows archive (`win32-x64.tar.gz`) is on the release page named in `scripts/install-l4.sh`, but this page has not been run on it. |
 
 ## 2. Install the plugin
