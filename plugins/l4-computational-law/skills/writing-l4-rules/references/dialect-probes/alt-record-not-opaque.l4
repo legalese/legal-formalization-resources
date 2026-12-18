@@ -1,5 +1,0 @@
-DECLARE Applicant HAS name IS A STRING
-
-GIVEN a IS AN Applicant
-GIVETH A BOOLEAN
-`is known` MEANS TRUE

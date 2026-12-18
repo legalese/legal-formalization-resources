@@ -1,3 +1,0 @@
-IMPORT prelude
-
-#EVAL RECORD `a` IS 1

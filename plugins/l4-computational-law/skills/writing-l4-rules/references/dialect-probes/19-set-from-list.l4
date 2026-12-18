@@ -1,3 +1,0 @@
-IMPORT prelude
-
-s MEANS setFromList (LIST "a", "b")
