@@ -47,13 +47,14 @@ lean-canadian-law's [corrections](https://github.com/richardsondx/lean-canadian-
 ### 3. Encode the meaning, in L4
 
 [L4 Commons](https://github.com/legalese/commons) is where the encodings are collected, and it has a [contributor's guide](https://github.com/legalese/commons#contributors-guide-add-your-countrys-law).
-In short, open [Claude Code](https://claude.com/claude-code), which needs a paid Claude account, and install the L4 plugin:
+In short, open [Claude Code](https://claude.com/claude-code), which needs a paid Claude account, in a clone of your fork of commons, and install the L4 plugin:
 
 ```
 /plugin marketplace add legalese/legal-formalization-resources
 /plugin install l4-computational-law@legalese
 ```
 
+The `encoding-a-subject` skill comes with the commons repository, in its `.claude/skills/` folder, so Claude Code has it when you work in the clone.
 Then ask for the whole job, naming your law:
 
 > Encode the Interpretation Act of Malaysia for the L4 Commons, solo, with the `encoding-a-subject` skill, from the seat of the individual the law applies to, and finish with a pull request to legalese/commons.

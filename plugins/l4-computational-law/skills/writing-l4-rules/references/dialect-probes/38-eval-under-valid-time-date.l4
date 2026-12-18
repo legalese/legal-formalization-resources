@@ -1,3 +1,0 @@
-IMPORT daydate
-
-#EVAL `EVAL UNDER VALID TIME` (Date 12 3 1995) 5

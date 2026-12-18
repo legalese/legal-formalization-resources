@@ -416,13 +416,13 @@ The commit read for each is in [read-at.md](read-at.md).
 
 This repository also carries tools for working with these formalizations in Claude Code.
 
-The [`l4-computational-law` plugin](plugins/l4-computational-law/) teaches an agent to write and check L4.
+The [`l4-computational-law` plugin](https://github.com/legalese/l4-ide/tree/main/plugins/l4-computational-law) teaches an agent to write and check L4, and gives it the `l4` command.
+It is kept in [legalese/l4-ide](https://github.com/legalese/l4-ide), and this repository's marketplace lists it from there.
 Install it with `/plugin marketplace add legalese/legal-formalization-resources`, then `/plugin install l4-computational-law@legalese`.
 If you have formalized some law in Lean, [Try L4 on your Lean formalization of law](start/from-lean.md) takes your agent through writing one provision in L4 and comparing the two.
 
-The [`reviewing-legal-formalizations` plugin](plugins/reviewing-legal-formalizations/) reviews a formalization of law for errors of interpretation and logic, and re-cuts the passage in L4.
-It builds on the plugin above: install both, with `/plugin install reviewing-legal-formalizations@legalese` after the first.
-It is a draft, and its [README](plugins/reviewing-legal-formalizations/skills/reviewing-legal-formalizations/README.md) says what was and was not tested.
+The plugin's [`reviewing-legal-formalizations`](https://github.com/legalese/l4-ide/tree/main/plugins/l4-computational-law/skills/reviewing-legal-formalizations) skill reviews a formalization of law for errors of interpretation and logic, and re-cuts the passage in L4.
+It is a draft, and its [README](https://github.com/legalese/l4-ide/blob/main/plugins/l4-computational-law/skills/reviewing-legal-formalizations/README.md) says what was and was not tested.
 
 ## Corpora of legislation, regulation and other legal text
 

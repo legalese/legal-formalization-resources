@@ -1,1 +1,0 @@
-#EVAL NOT TRUE OR FALSE -- the shelf refused this when the page measured it and main up to build 112 accepted it; main refuses it from build 114, and since R-NOT-2 unstable reads it as (NOT TRUE) OR FALSE

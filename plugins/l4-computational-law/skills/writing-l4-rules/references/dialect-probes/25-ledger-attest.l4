@@ -1,3 +1,0 @@
-IMPORT prelude
-
-#EVAL ATTEST `c` IS 3
