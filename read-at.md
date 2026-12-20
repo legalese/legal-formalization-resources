@@ -13,6 +13,7 @@ IgorBlink/kz-law-lean was read again on 14 December 2026.
 richardsondx/lean-canadian-law and richardsondx/semantica were read on 15 December 2026.
 dariodemh/IusGraph was read on 15 December 2026.
 luistodobom/pt_lean was read on 18 December 2026.
+CoyStan/articulo-71-cpeum and CoyStan/radar-normativo-mcp were read on 20 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -52,7 +53,9 @@ luistodobom/pt_lean was read on 18 December 2026.
 | [chaitanyarahalkar/australia-lean](https://github.com/chaitanyarahalkar/australia-lean) | `82e5af1d5f` |
 | [CodeBBakGoSu/krlaw](https://github.com/CodeBBakGoSu/krlaw) | `e1b51c5620` |
 | [Coeternal-LLC/law-dsl](https://github.com/Coeternal-LLC/law-dsl) | `42f9188d2c` |
+| [CoyStan/articulo-71-cpeum](https://github.com/CoyStan/articulo-71-cpeum) | `efa5b48cad` |
 | [CoyStan/lean-mexican-law](https://github.com/CoyStan/lean-mexican-law) | `ad2be22e71` |
+| [CoyStan/radar-normativo-mcp](https://github.com/CoyStan/radar-normativo-mcp) | `1b91b199d3` |
 | [crafter-research/leyes-pe](https://github.com/crafter-research/leyes-pe) | `6d60f72714` |
 | [craneq-io/engine](https://github.com/craneq-io/engine) | `b3588eb822` |
 | [ctf714/lean-china-law](https://github.com/ctf714/lean-china-law) | `8ce02708b1` |
