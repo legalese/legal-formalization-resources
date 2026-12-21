@@ -14,6 +14,7 @@ richardsondx/lean-canadian-law and richardsondx/semantica were read on 15 Decemb
 dariodemh/IusGraph was read on 15 December 2026.
 luistodobom/pt_lean was read on 18 December 2026.
 CoyStan/articulo-71-cpeum and CoyStan/radar-normativo-mcp were read on 20 December 2026.
+ukituki/awesome-proofs was read on 21 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -224,6 +225,7 @@ CoyStan/articulo-71-cpeum and CoyStan/radar-normativo-mcp were read on 20 Decemb
 | [Trinkle23897/lean-us-ca-tax](https://github.com/Trinkle23897/lean-us-ca-tax) | `2deaa69c15` |
 | [ttsim-dev/gettsim](https://github.com/ttsim-dev/gettsim) | `ff930421b5` |
 | [UALNT/lean-danish-law](https://github.com/UALNT/lean-danish-law) | `cf078c0981` |
+| [ukituki/awesome-proofs](https://github.com/ukituki/awesome-proofs) | `380a6bb6d3` |
 | [Unjuno/japan-tax-law-lean](https://github.com/Unjuno/japan-tax-law-lean) | `73a6103bf1` |
 | [ValentinStrach/eu-law-lean](https://github.com/ValentinStrach/eu-law-lean) | `b8e539f92f` |
 | [vespertinewater/PRCLaw](https://github.com/vespertinewater/PRCLaw) | `b350654d85` |
