@@ -516,6 +516,16 @@ Lawyers are invited to submit traps and engineers rule packs and statute files, 
 At the commit read, two days after the repository was created, GitHub lists one contributor and one merged pull request [Semantica: GitHub API, 2026-12-13].
 Lean Canadian Law is the stated first integration target, with gates 1 and 2 of 6 marked done [Semantica: use-cases/lean-canadian-law/README.md:70-92].
 
+**Update, 16 December 2026.**
+Between the commit this section read (`3287d7231162`) and `d0cef3b536` of 16 December, Semantica gained 118 commits [GitHub compare API, 2026-12-16].
+Its README now describes LawLib as "11 checker profiles across nine reasoning families", each with Lean proofs, model checks and certificate replay [Semantica@d0cef3b536: README.md:305, 309].
+On 16 December Lean Canadian Law merged a pilot for section 230 of the Canada Labour Code that uses LawLib [Lean Canadian Law: PR #1259].
+The pilot checks four readings of the section, for subsections (3), (1.1), (1) and (2.2), each proved equivalent to a Lean evaluator for every value of its input type [Lean Canadian Law@1b2006ba16: semantic/labour.md:3-15].
+It uses four LawLib files, unmodified (deontic KD, defeasible reasoning, a frame module and temporal reasoning), and says "the rest of LawLib is outside this pilot" [Lean Canadian Law@1b2006ba16: semantic/labour.md:59-64; vendor/lawlib.json].
+What the proofs establish is that each evaluator agrees with a reading its authors wrote down; the pilot itself says "review of the interpretation and findings remains separate" [Lean Canadian Law@1b2006ba16: semantic/labour.md:8].
+It excludes evidence assessment, calendar conversion, fractional weeks, union and displacement procedure, and remedies, and its deadline check "cannot decide whether delivery was as soon as possible" [Lean Canadian Law@1b2006ba16: semantic/labour.md:39, 46-47].
+On statute text in general, the figures above still hold at `d0cef3b536`: the strict grammar recognises 2 of 139 excerpts, the README still says most real statutory text is refused, and a test frozen before sampling 100 other Canadian Acts reports that the strict reader declined all 100 [Semantica@d0cef3b536: README.md:151, 162, 384].
+
 ## 11. Where it could go
 
 ### 11.1 The organising question, tested
