@@ -15,6 +15,7 @@ dariodemh/IusGraph was read on 15 December 2026.
 luistodobom/pt_lean was read on 18 December 2026.
 CoyStan/articulo-71-cpeum and CoyStan/radar-normativo-mcp were read on 20 December 2026.
 ukituki/awesome-proofs was read on 21 December 2026.
+pinchen147/singapore-law-lean was read on 23 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -173,6 +174,7 @@ ukituki/awesome-proofs was read on 21 December 2026.
 | [paul-cch/frlean](https://github.com/paul-cch/frlean) | `c706ce433d` |
 | [pCwOrM/lean-tr-law](https://github.com/pCwOrM/lean-tr-law) | `99a9d4b523` |
 | [peyton-thalman/retirement-tax-proofs](https://github.com/peyton-thalman/retirement-tax-proofs) | `246e0f3f88` |
+| [pinchen147/singapore-law-lean](https://github.com/pinchen147/singapore-law-lean) | `80e6a6f947` |
 | [platonicsocrates/lean-us-tax-code](https://github.com/platonicsocrates/lean-us-tax-code) | `ac91b60c28` |
 | [PolicyEngine/policyengine-us](https://github.com/PolicyEngine/policyengine-us) | `ac6d63fdda` |
 | [pragyaangaur/BNS-Lean-Check](https://github.com/pragyaangaur/BNS-Lean-Check) | `7e591ca3d1` |

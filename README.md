@@ -76,6 +76,7 @@ Levels: **structure** (sections, numbering, cross-references), **decisions** (ru
 | Repository | What it covers | Form | Level | Terms |
 |---|---|---|---|---|
 | [legalese/commons](https://github.com/legalese/commons) | Encodings of existing legal text, many of them Singapore Acts; drafts | L4 | Decisions, with some obligations | Apache-2.0; source texts under their own terms |
+| [pinchen147/singapore-law-lean](https://github.com/pinchen147/singapore-law-lean) ([site](https://singapore-law-lean.pinchen.me), in five languages; [announcement](https://x.com/pinchenchong/status/2135647134766825695)) | Singapore's Constitution and 551 Acts, mainly as at 31 December 2021. Reports 117,945 cross-references checked, 29 of them broken, in 12 laws, and 344 surprising results of reading the words literally, 314 with a Lean proof. It says many are deliberate and are not mistakes, that every candidate, 45 rejected ones included, is kept with the reason, and that no lawyer has reviewed it. We saw no reviewer named. We have not checked them | Lean | Structure; small decision models with proofs for 314 of the results it reports | Code, proofs and notes MIT; statute text © Government of Singapore |
 | Singapore's Acts, 2020 Revised Edition (Legalese) | 512 Acts, as consolidated at 31 December 2021 | Lean | Structure | Not yet published |
 
 ## Other formalizations
@@ -92,6 +93,7 @@ We read lean-canadian-law and Semantica on 15 December 2026.
 We read pt_lean on 18 December 2026.
 We read articulo-71-cpeum and radar-normativo-mcp on 20 December 2026.
 We read awesome-proofs on 21 December 2026.
+We read singapore-law-lean, which is in the [Singapore](#singapore) table above, on 23 December 2026.
 We built none of them and checked none of the faults any of them reports.
 The commit read for each is in [read-at.md](read-at.md).
 
