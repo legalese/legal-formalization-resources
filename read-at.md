@@ -16,6 +16,7 @@ luistodobom/pt_lean was read on 18 December 2026.
 CoyStan/articulo-71-cpeum and CoyStan/radar-normativo-mcp were read on 20 December 2026.
 ukituki/awesome-proofs was read on 21 December 2026.
 pinchen147/singapore-law-lean was read on 23 December 2026.
+felixinberlin/MappingTheLaw was read on 29 December 2026.
 
 | Repository | Commit |
 |---|---|
@@ -81,6 +82,7 @@ pinchen147/singapore-law-lean was read on 23 December 2026.
 | [elcomparemaquito/ley-chilena-lean](https://github.com/elcomparemaquito/ley-chilena-lean) | `f671a1ed84` |
 | [EytanRozenblum/loi_francaise_lean](https://github.com/EytanRozenblum/loi_francaise_lean) | `7cddfc397c` |
 | [Faustus-Faber/StateMachineBD](https://github.com/Faustus-Faber/StateMachineBD) | `48160e6d42` |
+| [felixinberlin/MappingTheLaw](https://github.com/felixinberlin/MappingTheLaw) | `aa378af000` |
 | [festy23/lean-russian-laws](https://github.com/festy23/lean-russian-laws) | `3da2e53f92` |
 | [Fink692/Lean-Law](https://github.com/Fink692/Lean-Law) | `e62d6d6ffe` |
 | [fiscalisto/leyes-mexico-lean](https://github.com/fiscalisto/leyes-mexico-lean) | `c0597198b0` |
