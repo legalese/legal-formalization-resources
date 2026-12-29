@@ -531,6 +531,10 @@ Further reading:
 - Felix Ringe and Linus Folkerts, [Legal exploits may emerge at scale](https://felixringe.com/legal-exploits) (28 October 2026).
   Its authors write that they share only vulnerabilities whose exploitation they believe would not cause serious harm.
 - Greg Sadler and Nathan Sherburn, [Legal Zero-Days: A Novel Risk Vector for Advanced AI Systems](https://arxiv.org/abs/2508.10050).
+- Meng Weng Wong of Legalese, which maintains this list, [a thread on X about two embarrassments to come](https://x.com/mengwong/status/2133711082560815456) (18 December 2026).
+  The first is technical: encodings that hold too little of what the law means.
+  The second is legal: errors reported in bulk to governments and met with a yawn, because law has its own ways of resolving most of them.
+  It also points to people who were arrested or fined after they reported a flaw.
 - From software: the [CERT Guide to Coordinated Vulnerability Disclosure](https://certcc.github.io/CERT-Guide-to-CVD/).
 
 ## Coming soon
