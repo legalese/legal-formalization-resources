@@ -71,9 +71,9 @@ pinchen147/singapore-law-lean was read on 23 December 2026.
 | [degrootruben/lean-dutch-law](https://github.com/degrootruben/lean-dutch-law) | `dd815581d7` |
 | [devitltduk/uk-tax-lean](https://github.com/devitltduk/uk-tax-lean) | `e44981ef1f` |
 | [devskale/lean4austrianlaw](https://github.com/devskale/lean4austrianlaw) | `b59ced8d9f` |
-| [dg996/dvns-law](https://github.com/dg996/dvns-law) | `14ce7ca3ed` |
 | [djcopp/nz-law-lean](https://github.com/djcopp/nz-law-lean) | `2b7a123eef` |
 | [docceri/finnishlawlean](https://github.com/docceri/finnishlawlean) | `079e8f8041` |
+| [domgag96/dvns-law](https://github.com/domgag96/dvns-law) | `1577cd52ef` (README only; the Lean files at `14ce7ca3ed`) |
 | [DorianSternVukotic/hr-tax-formal](https://github.com/DorianSternVukotic/hr-tax-formal) | `4a30cc324c` |
 | [dsanchezp18/leyes-ecuador-lean](https://github.com/dsanchezp18/leyes-ecuador-lean) | `c85994cd03` |
 | [dtsbourg/fr-law-formal](https://github.com/dtsbourg/fr-law-formal) | `457b01c9cb` |
